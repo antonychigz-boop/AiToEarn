@@ -1,6 +1,6 @@
 import { OnWorkerEvent, WorkerHost } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { AssetsService } from '@yikart/assets'
 import { AssetType } from '@yikart/mongodb'
 import { Job } from 'bullmq'

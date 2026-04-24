@@ -1,6 +1,6 @@
 import { Inject, Injectable, Logger } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
-import { AccountType, PublishStatus } from '@yikart/aitoearn-server-client'
+import { QueueService } from '@yikart/genybee-queue'
+import { AccountType, PublishStatus } from '@yikart/genybee-server-client'
 import { AppException, ResponseCode } from '@yikart/common'
 import { PublishRecord, PublishType } from '@yikart/mongodb'
 import { youtube_v3 } from 'googleapis'

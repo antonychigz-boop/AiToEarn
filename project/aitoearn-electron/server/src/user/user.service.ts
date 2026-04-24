@@ -241,7 +241,7 @@ export class UserService {
       .digest('hex')
       .substring(0, 16);
 
-    const combinedSalt = 'aitoearn' + phoneHash;
+    const combinedSalt = 'genybee' + phoneHash;
 
     const hash = crypto
       .createHash('sha256')

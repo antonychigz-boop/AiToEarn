@@ -1,6 +1,6 @@
 import { Body, Controller, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc, UserType } from '@yikart/common'
 import { CreateToUserDto } from '../notification/notification.dto'
 import { NotificationService } from '../notification/notification.service'

@@ -1,6 +1,6 @@
 import { WorkerHost } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { CreditsRefundData, QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { CreditsRefundData, QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { DeductCreditsDto } from '@yikart/helpers'
 import { Job } from 'bullmq'
 import { CreditsService } from './credits.service'

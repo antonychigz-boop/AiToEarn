@@ -1,6 +1,6 @@
 import { Controller, Get, Query } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { AssetListVo } from '@yikart/assets'
 import { ApiDoc, createZodDto, PaginationDtoSchema, UserType } from '@yikart/common'
 import { AssetRepository, AssetStatus, AssetType } from '@yikart/mongodb'

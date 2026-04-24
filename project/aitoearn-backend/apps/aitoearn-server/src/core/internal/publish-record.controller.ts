@@ -7,7 +7,7 @@
  */
 import { BadRequestException, Body, Controller, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { AccountType, ApiDoc } from '@yikart/common'
 import { DonePublishRecordDto, GetPublishRecordDetailDto, PublishDayInfoListDto, PublishRecordIdDto, PublishRecordListFilterDto } from '../publish-record/publish-record.dto'
 import { PublishRecordService } from '../publish-record/publish-record.service'

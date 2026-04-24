@@ -1,6 +1,6 @@
 import { Controller, Get, Query, Res } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, Public, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, Public, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { Response } from 'express'
 import { GetAuthUrlDto, GoogleBusinessAuthCallbackDto } from './google-business.dto'

@@ -1,7 +1,7 @@
 {
-  "name": "aitoearn-auth",
+  "name": "genybee-auth",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "libs/aitoearn-auth/src",
+  "sourceRoot": "libs/genybee-auth/src",
   "projectType": "library",
   "release": {
     "version": {
@@ -16,11 +16,11 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/libs/aitoearn-auth",
-        "tsConfig": "libs/aitoearn-auth/tsconfig.lib.json",
-        "packageJson": "libs/aitoearn-auth/package.json",
-        "main": "libs/aitoearn-auth/src/index.ts",
-        "assets": ["libs/aitoearn-auth/*.md"]
+        "outputPath": "dist/libs/genybee-auth",
+        "tsConfig": "libs/genybee-auth/tsconfig.lib.json",
+        "packageJson": "libs/genybee-auth/package.json",
+        "main": "libs/genybee-auth/src/index.ts",
+        "assets": ["libs/genybee-auth/*.md"]
       }
     },
     "nx-release-publish": {

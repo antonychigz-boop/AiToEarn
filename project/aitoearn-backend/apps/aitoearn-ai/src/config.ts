@@ -1,5 +1,5 @@
-import { aitoearnAuthConfigSchema } from '@yikart/aitoearn-auth'
-import { aitoearnServerClientConfigSchema } from '@yikart/aitoearn-server-client'
+import { genybeeAuthConfigSchema } from '@yikart/genybee-auth'
+import { genybeeServerClientConfigSchema } from '@yikart/genybee-server-client'
 import { assetsConfigSchema } from '@yikart/assets'
 import { baseConfig, createZodDto, selectConfig } from '@yikart/common'
 import { AiLogChannel, mongodbConfigSchema } from '@yikart/mongodb'
@@ -200,11 +200,11 @@ export const agentConfigSchema = z.object({
 
 export const appConfigSchema = z.object({
   ...baseConfig.shape,
-  auth: aitoearnAuthConfigSchema,
+  auth: genybeeAuthConfigSchema,
   redis: redisConfigSchema,
   mongodb: mongodbConfigSchema,
   redlock: redlockConfigSchema,
-  serverClient: aitoearnServerClientConfigSchema,
+  serverClient: genybeeServerClientConfigSchema,
   assets: assetsConfigSchema,
   ai: aiConfigSchema,
   agent: agentConfigSchema,

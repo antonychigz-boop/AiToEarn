@@ -15,7 +15,7 @@ import {
 } from '@nestjs/common'
 import { SSE_METADATA } from '@nestjs/common/constants'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, Public, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, Public, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, AppException, ResponseCode, UserType } from '@yikart/common'
 import { ContentGenerationTaskStatus } from '@yikart/mongodb'
 import { RedisPubSubService } from '@yikart/redis'

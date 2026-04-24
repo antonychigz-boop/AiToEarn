@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common'
-import { AitoearnServerClientModule } from '@yikart/aitoearn-server-client'
+import { AitoearnServerClientModule } from '@yikart/genybee-server-client'
 import { HelpersModule } from '@yikart/helpers'
 import { config } from '../../config'
 import { AideoModule } from '../ai/aideo'

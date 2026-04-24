@@ -7,7 +7,7 @@
  */
 import { Controller, Get } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { UserService } from './user.service'
 

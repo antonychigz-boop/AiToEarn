@@ -104,7 +104,7 @@ module.exports = {
   // 数据库
   mongodb: {
     uri: `mongodb://${MONGODB_USERNAME}:${encodeURIComponent(MONGODB_PASSWORD)}@${MONGODB_HOST}:${MONGODB_PORT}/?authSource=admin&directConnection=true`,
-    dbName: 'aitoearn',
+    dbName: 'genybee',
   },
 
   // 缓存/队列
@@ -127,7 +127,7 @@ module.exports = {
   channel: {
     channelDb: {
       uri: `mongodb://${MONGODB_USERNAME}:${encodeURIComponent(MONGODB_PASSWORD)}@${MONGODB_HOST}:${MONGODB_PORT}/?authSource=admin&directConnection=true`,
-      dbName: 'aitoearn_channel',
+      dbName: 'genybee_channel',
     },
     moreApi: {
       platApiUri: 'https://platapi.yikart.cn',
@@ -232,7 +232,7 @@ module.exports = {
     wxPlat: {
       id: WXPLAT_APP_ID,
       secret: WXPLAT_APP_SECRET,
-      token: 'aitoearn',
+      token: 'genybee',
       encodingAESKey: WXPLAT_ENCODING_AES_KEY,
       authBackHost: `https://${APP_DOMAIN}/platcallback`,
     },
@@ -266,7 +266,7 @@ module.exports = {
       },
     },
     defaults: {
-      from: 'noreply@tx.aitoearn.ai',
+      from: 'noreply@tx.genybee.ai',
     },
   },
   aliSms: {

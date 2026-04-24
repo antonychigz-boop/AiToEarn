@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { PublishType } from '@yikart/aitoearn-server-client'
+import { PublishType } from '@yikart/genybee-server-client'
 import { AccountType, AppException, ResponseCode } from '@yikart/common'
 import axios, { AxiosResponse } from 'axios'
 import { getCurrentTimestamp } from '../../../../common/utils/time.util'

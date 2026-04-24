@@ -9,8 +9,8 @@ import {
 import { Reflector } from '@nestjs/core'
 import { JwtService } from '@nestjs/jwt'
 import { ApiKeyRepository, UserRepository, UserStatus } from '@yikart/mongodb'
-import { AitoearnAuthConfig } from './aitoearn-auth.config'
-import { IS_PUBLIC_KEY } from './aitoearn-auth.constants'
+import { AitoearnAuthConfig } from './genybee-auth.config'
+import { IS_PUBLIC_KEY } from './genybee-auth.constants'
 
 @Injectable()
 export class AitoearnAuthGuard implements CanActivate {

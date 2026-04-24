@@ -91,7 +91,7 @@ export default function ExtensionPrivacyPolicyPage() {
               <p className={styles.sectionContent}>
                 AiToEarn Extension is a browser extension designed to help users automate content
                 publishing, engagement, and social media tasks seamlessly with the AiToEarn web
-                platform (https://aitoearn.ai). The extension works in conjunction with supported
+                platform (https://genybee.ai). The extension works in conjunction with supported
                 social media platforms including Douyin, Xiaohongshu (Little Red Book), and other
                 services.
               </p>
@@ -188,7 +188,7 @@ export default function ExtensionPrivacyPolicyPage() {
               <ul className={styles.listContent}>
                 <li>douyin.com - For Douyin platform integration</li>
                 <li>xiaohongshu.com - For Xiaohongshu platform integration</li>
-                <li>aitoearn.ai - For communication with AiToEarn web platform</li>
+                <li>genybee.ai - For communication with AiToEarn web platform</li>
               </ul>
             </section>
 
@@ -354,11 +354,11 @@ export default function ExtensionPrivacyPolicyPage() {
                 <p className={styles.contactText}>
                   <strong>Email:</strong>
                   {' '}
-                  hello@aitoearn.ai
+                  hello@genybee.ai
                   <br />
                   <strong>Website:</strong>
                   {' '}
-                  https://aitoearn.ai
+                  https://genybee.ai
                 </p>
               </div>
             </section>

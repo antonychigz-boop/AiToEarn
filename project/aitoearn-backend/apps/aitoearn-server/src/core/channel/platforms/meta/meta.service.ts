@@ -4,7 +4,7 @@ import {
   AccountStatus,
   AccountType,
   NewAccount,
-} from '@yikart/aitoearn-server-client'
+} from '@yikart/genybee-server-client'
 import { Account, OAuth2CredentialRepository } from '@yikart/channel-db'
 import { AppException, getErrorMessage, getErrorStack, ResponseCode } from '@yikart/common'
 import { RedisService } from '@yikart/redis'

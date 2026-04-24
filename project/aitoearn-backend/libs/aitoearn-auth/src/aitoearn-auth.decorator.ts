@@ -1,5 +1,5 @@
 import { createParamDecorator, ExecutionContext, SetMetadata } from '@nestjs/common'
-import { IS_INTERNAL_KEY, IS_PUBLIC_KEY } from './aitoearn-auth.constants'
+import { IS_INTERNAL_KEY, IS_PUBLIC_KEY } from './genybee-auth.constants'
 
 export const GetToken = createParamDecorator(
   (_data: string, ctx: ExecutionContext) => {

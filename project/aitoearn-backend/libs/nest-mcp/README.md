@@ -1,4 +1,4 @@
-# @yikart/aitoearn-queue
+# @yikart/genybee-queue
 
 统一的队列管理模块，基于 BullMQ 实现。
 
@@ -14,11 +14,11 @@
 ### 在应用中导入模块
 
 ```typescript
-import { AitoearnQueueModule } from '../src/queue.module'
+import { Geny BeeQueueModule } from '../src/queue.module'
 
 @Module({
   imports: [
-    AitoearnQueueModule.forRoot({
+    Geny BeeQueueModule.forRoot({
       redis: {
         host: 'localhost',
         port: 6379,

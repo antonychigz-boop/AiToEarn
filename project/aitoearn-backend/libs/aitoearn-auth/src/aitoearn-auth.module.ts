@@ -1,9 +1,9 @@
 import { DynamicModule, Module } from '@nestjs/common'
 import { APP_GUARD } from '@nestjs/core'
 import { JwtModule } from '@nestjs/jwt'
-import { AitoearnAuthConfig } from './aitoearn-auth.config'
-import { AitoearnAuthGuard } from './aitoearn-auth.guard'
-import { AitoearnAuthService } from './aitoearn-auth.service'
+import { AitoearnAuthConfig } from './genybee-auth.config'
+import { AitoearnAuthGuard } from './genybee-auth.guard'
+import { AitoearnAuthService } from './genybee-auth.service'
 
 @Module({})
 export class AitoearnAuthModule {

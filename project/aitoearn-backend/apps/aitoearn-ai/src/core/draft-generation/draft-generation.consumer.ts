@@ -1,6 +1,6 @@
 import { WorkerHost } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { DraftGenerationData, QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { DraftGenerationData, QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { getErrorMessage } from '@yikart/common'
 import { AiLogRepository, AiLogStatus } from '@yikart/mongodb'
 import { Job } from 'bullmq'

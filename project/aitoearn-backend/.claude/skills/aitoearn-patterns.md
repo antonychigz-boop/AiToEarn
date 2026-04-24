@@ -1,12 +1,12 @@
 ---
-name: aitoearn-patterns
-description: Coding patterns extracted from aitoearn-monorepo
+name: genybee-patterns
+description: Coding patterns extracted from genybee-monorepo
 version: 1.0.0
 source: local-git-analysis
 analyzed_commits: 200
 ---
 
-# Aitoearn Monorepo Patterns
+# Geny Bee Monorepo Patterns
 
 ## Commit Conventions
 
@@ -37,14 +37,14 @@ chore: add vitest setup and MCP unit tests
 
 ### Monorepo Structure (Nx)
 ```
-aitoearn-monorepo/
+genybee-monorepo/
 ├── apps/                          # Application services
-│   ├── aitoearn-admin-server/     # Admin backend
-│   ├── aitoearn-ai/               # AI service (MCP, agents)
-│   ├── aitoearn-channel/          # Channel integrations
-│   ├── aitoearn-payment/          # Payment processing
-│   ├── aitoearn-server/           # Main API server
-│   ├── aitoearn-task/             # Task management
+│   ├── genybee-admin-server/     # Admin backend
+│   ├── genybee-ai/               # AI service (MCP, agents)
+│   ├── genybee-channel/          # Channel integrations
+│   ├── genybee-payment/          # Payment processing
+│   ├── genybee-server/           # Main API server
+│   ├── genybee-task/             # Task management
 │   └── browser-automation-worker/ # Browser automation
 ├── libs/                          # Shared libraries
 │   ├── common/                    # Common utilities, DTOs, enums
@@ -54,7 +54,7 @@ aitoearn-monorepo/
 │   ├── statistics-db/             # Statistics database
 │   ├── payment-db/                # Payment database
 │   ├── helpers/                   # Business helpers
-│   └── aitoearn-*-client/         # Inter-service clients
+│   └── genybee-*-client/         # Inter-service clients
 └── CLAUDE.md                      # Development standards
 ```
 
@@ -172,7 +172,7 @@ throw new AppException(ResponseCode.PaymentPriceNotFound, { priceId: 'price_xxx'
 
 ### Test Location
 ```
-apps/aitoearn-ai/src/core/agent/mcp/
+apps/genybee-ai/src/core/agent/mcp/
 ├── media.mcp.ts
 ├── media.mcp.spec.ts
 ├── mcp.utils.ts
@@ -203,7 +203,7 @@ pnpm lint -w
 Based on git history, these files change most often:
 1. `libs/common/src/i18n/messages.ts` - i18n messages
 2. `libs/common/src/enums/response-code.enum.ts` - Response codes
-3. `libs/aitoearn-channel-client/src/interfaces/publishing.interface.ts`
+3. `libs/genybee-channel-client/src/interfaces/publishing.interface.ts`
 4. `libs/task-db/src/schemas/user-task.schema.ts`
 5. `libs/mongodb/src/schemas/publishRecord.schema.ts`
 

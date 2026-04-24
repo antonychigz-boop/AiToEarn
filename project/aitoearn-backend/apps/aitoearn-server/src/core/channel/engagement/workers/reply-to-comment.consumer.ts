@@ -1,6 +1,6 @@
 import { WorkerHost } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { EngagementTaskStatus } from '@yikart/channel-db'
 import { Job } from 'bullmq'
 import { ChannelAccountService } from '../../platforms/channel-account.service'

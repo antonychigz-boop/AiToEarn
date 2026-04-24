@@ -1,47 +1,94 @@
+```
+# Dependencies
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+.bazel/
+.build/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.
+pip-log.txt
+pipenv.lock
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+$RECYCLE.BIN/
+*.sublime-workspace
+.next/
+.nuxt/
+.vuepress/dist/
+public/dist/
+.nyc_output
+coverage/
+lib-cov
+
+# TypeScript
+*.tsbuildinfo
+*.js.map
+*.jsx.map
+*.ts.map
+*.tsx.map
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*
+
 # Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-dist-electron
-release
-*.local
-.vscode
-# Editor directories and files
-.vscode/.debug.env
-.idea
+# OS generated files
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-# .env
-
-#lockfile
-# package-lock.json
-# pnpm-lock.yaml
-# yarn.lock
-/test-results/
-/playwright-report/
-/playwright/.cache/
-
-# 忽略所有.db文件
-*.db
-
-# 忽略所有.exe文件
-*.exe
-
-# 忽略/public/bin目录下的非.md文件
-public/bin/*
-!public/bin/webkit
-!public/bin/*.md
-
-sh/*
-project/web/.cursor/
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```

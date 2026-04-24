@@ -1,6 +1,6 @@
 import { DynamicModule, Module } from '@nestjs/common'
-import { AitoearnServerClientConfig } from './aitoearn-server-client.config'
-import { AitoearnServerClientService } from './aitoearn-server-client.service'
+import { AitoearnServerClientConfig } from './genybee-server-client.config'
+import { AitoearnServerClientService } from './genybee-server-client.service'
 import { AccountService, BrandLibService, ContentService, NotificationService, PlatformService, PublishingService, PublishRecordService, ShortLinkService, TaskService, UserService } from './clients'
 
 @Module({})

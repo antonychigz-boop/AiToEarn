@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lng: stri
   return {
     title: t('title'),
     description: t('content'),
-    keywords: 'aitoearn, AiToEarn, ai, earn, aitoearn.com',
+    keywords: 'genybee, AiToEarn, ai, earn, genybee.com',
     alternates: {
       languages: Object.fromEntries(alternateRefs.map(({ href, hreflang }) => [hreflang, href])),
     },
@@ -75,7 +75,7 @@ export default async function RootLayout({
             url: baseUrl,
             logo: `${baseUrl}/logo.png`,
             description: 'AI-powered content creation and social media management platform',
-            sameAs: ['https://twitter.com/aitoearn', 'https://www.linkedin.com/company/aitoearn'],
+            sameAs: ['https://twitter.com/genybee', 'https://www.linkedin.com/company/genybee'],
           }}
           website={{
             name: 'AiToEarn',

@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { PublishType } from '@yikart/aitoearn-server-client'
+import { PublishType } from '@yikart/genybee-server-client'
 import { AccountType, AppException, ResponseCode } from '@yikart/common'
 import { getCurrentTimestamp } from '../../../../common/utils/time.util'
 import { LinkedInShareRequest, LinkedInUploadRequest, MemberNetworkVisibility, ShareMediaCategory, UploadRecipe } from '../../libs/linkedin/linkedin.interface'
@@ -128,7 +128,7 @@ export class LinkedinService extends MetaBaseService {
     const initUploadResp = await this.linkedinAPIService.initMediaUpload(credential.access_token, initMediaUploadReq)
     const uploadURL = initUploadResp.value.uploadMechanism['com.linkedin.digitalmedia.uploading.MediaUploadHttpRequest'].uploadUrl
 
-    await this.linkedinAPIService.streamUpload(credential.access_token, uploadURL, 'https://aitoearn.s3.ap-southeast-1.amazonaws.com/production/temp/uploads/9287ddb9-2180-4a3a-9cb2-91fadc1e50be.mp4')
+    await this.linkedinAPIService.streamUpload(credential.access_token, uploadURL, 'https://genybee.s3.ap-southeast-1.amazonaws.com/production/temp/uploads/9287ddb9-2180-4a3a-9cb2-91fadc1e50be.mp4')
     const createShareReq: LinkedInShareRequest = {
       author: this.generateURN(accountId),
       lifecycleState: 'PUBLISHED',

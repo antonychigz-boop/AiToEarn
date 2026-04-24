@@ -1,6 +1,6 @@
 import { DynamicModule, Module } from '@nestjs/common'
-import { AitoearnAiClientConfig } from './aitoearn-ai-client.config'
-import { AitoearnAiClientService } from './aitoearn-ai-client.service'
+import { AitoearnAiClientConfig } from './genybee-ai-client.config'
+import { AitoearnAiClientService } from './genybee-ai-client.service'
 import { AgentService } from './clients/agent.service'
 import { AiService } from './clients/ai.service'
 

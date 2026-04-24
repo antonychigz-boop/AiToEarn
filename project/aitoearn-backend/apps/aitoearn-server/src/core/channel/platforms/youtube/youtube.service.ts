@@ -1,6 +1,6 @@
 import { Readable } from 'node:stream'
 import { Injectable, Logger } from '@nestjs/common'
-import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/aitoearn-server-client'
+import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/genybee-server-client'
 import { Account, OAuth2Credential } from '@yikart/channel-db'
 import { AppException, getErrorMessage, ResponseCode } from '@yikart/common'
 import { RedisService } from '@yikart/redis'

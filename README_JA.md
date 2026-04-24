@@ -1,8 +1,8 @@
-# [Aitoearn：個人ビジネス向けAIコンテンツマーケティングエージェント](https://aitoearn.ai)
+# [Geny Bee：個人ビジネス向けAIコンテンツマーケティングエージェント](https://genybee.ai)
 
-<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FAiToEarn | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FGeny Bee | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-[![GitHub stars](https://img.shields.io/github/stars/yikart/AiToEarn?color=fa6470)](https://github.com/yikart/AiToEarn/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/yikart/Geny Bee?color=fa6470)](https://github.com/yikart/Geny Bee/stargazers)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Required Node.JS 20.18.x](https://img.shields.io/static/v1?label=node&message=20.18.x&logo=node.js&color=3f893e)](https://nodejs.org/about/releases)
 
@@ -10,12 +10,12 @@
 
 **収益化 · 公開 · エンゲージメント · クリエイト —— オールインワンプラットフォーム。**
 
-AiToEarnは**AI自動化**を通じて、クリエイター、ブランド、企業が世界中の主要プラットフォームでコンテンツを構築、配信、収益化するのを支援します。
+Geny Beeは**AI自動化**を通じて、クリエイター、ブランド、企業が世界中の主要プラットフォームでコンテンツを構築、配信、収益化するのを支援します。
 
 対応チャンネル：
 抖音（Douyin）、小紅書（Rednote）、快手（Kuaishou）、bilibili、TikTok、YouTube、Facebook、Instagram、Threads、Twitter（X）、Pinterest、LinkedIn
 
-## 🚀 AiToEarnをすぐに使う（5つの方法）
+## 🚀 Geny Beeをすぐに使う（5つの方法）
 
 | 方法 | 対象 | デプロイ必要？ |
 |------|------|--------------|
@@ -29,21 +29,21 @@ AiToEarnは**AI自動化**を通じて、クリエイター、ブランド、企
 
 ## 最新情報
 
-- **2026-04-20**: OpenClaw（ロブスター）で AiToEarn の収益化タスクに新対応し、OpenClaw 内で直接受け取り実行できるようになりました。
-- **2026-03-26**: [2.1バージョン](https://www.aitoearn.ai/) — コンテンツ取引マーケットプレイスをリリース。OpenClaw（ロブスター）対応を追加し、OpenClaw内で直接AiToEarnを使用可能に。MCPプロトコル対応を追加し、Claude、CursorなどMCP対応のエージェントやLLMでAiToEarnを使用可能に。
-- **2026-02-07**: [1.8.0バージョン](https://www.aitoearn.ai/) — オフライン店舗プロモーションソリューションを追加。レストラン、小売店、民宿、美容室、ジムなど多様なオフラインビジネスに対応。オフラインのプロモーション活動を実行可能なオンライン拡散タスクに変換し、コンテンツ公開とユーザー参加メカニズムを通じて店舗のオンライン露出と来店トラフィックの増加を支援。
-- **2025-12-15**: 「All In Agent」の始まり！コンテンツの自動生成・公開、そしてAitoearnの操作を支援するスーパーAIエージェントを追加。[v1.4.3](https://github.com/yikart/AiToEarn/releases/tag/v1.4.3)
-- **2025-11-28**: アプリ内自動更新に対応。作成画面に多くのAI機能を追加：要約、拡張、画像生成、動画生成、タグ生成など。Nano Banana Proにも対応。[v1.4.0](https://github.com/yikart/AiToEarn/releases/tag/v1.4.0)
-- **2025-11-12**: 初のオープンソースで完全に使用可能なバージョン。[v1.3.2](https://github.com/yikart/AiToEarn/releases/tag/v1.3.2)
-- **2025-09-16**: 初の海外展開バージョン、Facebook、Instagram、Threads、Twitter、YouTube、TikTok、Pinterestに対応。[v1.0.18](https://github.com/yikart/AiToEarn/releases/tag/v1.0.18)
-- **2025-02-26**: 初のオープンソースバージョン、小紅書・抖音・快手・ビデオアカウントへのワンクリック動画投稿を実現。[v0.1.1](https://github.com/yikart/AiToEarn/releases/tag/v0.1.1)
+- **2026-04-20**: OpenClaw（ロブスター）で Geny Bee の収益化タスクに新対応し、OpenClaw 内で直接受け取り実行できるようになりました。
+- **2026-03-26**: [2.1バージョン](https://www.genybee.ai/) — コンテンツ取引マーケットプレイスをリリース。OpenClaw（ロブスター）対応を追加し、OpenClaw内で直接Geny Beeを使用可能に。MCPプロトコル対応を追加し、Claude、CursorなどMCP対応のエージェントやLLMでGeny Beeを使用可能に。
+- **2026-02-07**: [1.8.0バージョン](https://www.genybee.ai/) — オフライン店舗プロモーションソリューションを追加。レストラン、小売店、民宿、美容室、ジムなど多様なオフラインビジネスに対応。オフラインのプロモーション活動を実行可能なオンライン拡散タスクに変換し、コンテンツ公開とユーザー参加メカニズムを通じて店舗のオンライン露出と来店トラフィックの増加を支援。
+- **2025-12-15**: 「All In Agent」の始まり！コンテンツの自動生成・公開、そしてGeny Beeの操作を支援するスーパーAIエージェントを追加。[v1.4.3](https://github.com/yikart/Geny Bee/releases/tag/v1.4.3)
+- **2025-11-28**: アプリ内自動更新に対応。作成画面に多くのAI機能を追加：要約、拡張、画像生成、動画生成、タグ生成など。Nano Banana Proにも対応。[v1.4.0](https://github.com/yikart/Geny Bee/releases/tag/v1.4.0)
+- **2025-11-12**: 初のオープンソースで完全に使用可能なバージョン。[v1.3.2](https://github.com/yikart/Geny Bee/releases/tag/v1.3.2)
+- **2025-09-16**: 初の海外展開バージョン、Facebook、Instagram、Threads、Twitter、YouTube、TikTok、Pinterestに対応。[v1.0.18](https://github.com/yikart/Geny Bee/releases/tag/v1.0.18)
+- **2025-02-26**: 初のオープンソースバージョン、小紅書・抖音・快手・ビデオアカウントへのワンクリック動画投稿を実現。[v0.1.1](https://github.com/yikart/Geny Bee/releases/tag/v0.1.1)
 
 <details>
   <summary><h2 style="display:inline;margin:0">目次</h2></summary>
 
   <br/>
 
-  1. [AiToEarnをすぐに使う（5つの方法）](#-aitoearnをすぐに使う5つの方法)
+  1. [Geny Beeをすぐに使う（5つの方法）](#-genybeeをすぐに使う5つの方法)
   2. [最新情報](#最新情報)
   3. [主な機能](#主な機能)
   4. [API Keyの取得方法](#get-api-key)
@@ -54,7 +54,7 @@ AiToEarnは**AI自動化**を通じて、クリエイター、ブランド、企
 
 ## 主な機能
 
-AiToEarnはコンテンツクリエイターの完全な収益化パイプラインを中心に、4つのエージェント機能を提供します：
+Geny Beeはコンテンツクリエイターの完全な収益化パイプラインを中心に、4つのエージェント機能を提供します：
 
 > **収益化 · 公開 · エンゲージメント · クリエイト**
 
@@ -62,7 +62,7 @@ AiToEarnはコンテンツクリエイターの完全な収益化パイプライ
 
 ### 💰 収益化 —— コンテンツで稼ぐ
 
-AiToEarnの最も重要な目標：**すべてのクリエイターが稼げるようにする**。
+Geny Beeの最も重要な目標：**すべてのクリエイターが稼げるようにする**。
 
 クリエイターはプラットフォーム上でコンテンツを販売し、ブランドのプロモーションタスクを完了できます。すべての決済は成果報酬型で、3つの決済モードを提供：
 
@@ -100,7 +100,7 @@ AiToEarnの最も重要な目標：**すべてのクリエイターが稼げる�
 
 ### 💬 エンゲージメント —— コンテンツ交流エージェント
 
-AiToEarnブラウザ拡張機能を通じて、上記のすべてのプラットフォームで自動化された交流運用を実現。
+Geny Beeブラウザ拡張機能を通じて、上記のすべてのプラットフォームで自動化された交流運用を実現。
 
 - **自動化アクション**：自動いいね、保存、フォロー — 大規模な一括操作
 - **AIスマート返信**：LLMを使用して各コメントに的確な返信を生成
@@ -137,8 +137,8 @@ AiToEarnブラウザ拡張機能を通じて、上記のすべてのプラット
 
 最も簡単な方法 — ブラウザを開くだけで使用可能：
 
-- 🇨🇳 中国のユーザー：**[aitoearn.cn](https://aitoearn.cn/)**
-- 🌍 その他のユーザー：**[aitoearn.ai](https://aitoearn.ai/)**
+- 🇨🇳 中国のユーザー：**[genybee.cn](https://genybee.cn/)**
+- 🌍 その他のユーザー：**[genybee.ai](https://genybee.ai/)**
 
 ---
 
@@ -148,7 +148,7 @@ AiToEarnブラウザ拡張機能を通じて、上記のすべてのプラット
 
 **3ステップで取得**：
 
-1. [aitoearn.cn](https://aitoearn.cn/)（中国）または[aitoearn.ai](https://aitoearn.ai/)（その他）を開き、登録・ログイン
+1. [genybee.cn](https://genybee.cn/)（中国）または[genybee.ai](https://genybee.ai/)（その他）を開き、登録・ログイン
 2. 左メニューの**設定**をクリック
 3. **API Key**に移動し、作成をクリックして、生成されたキーをコピー
 
@@ -165,14 +165,14 @@ AiToEarnブラウザ拡張機能を通じて、上記のすべてのプラット
 **プラグインをインストール**
 
 ```bash
-npx -y @aitoearn/openclaw-plugin-cli
+npx -y @genybee/openclaw-plugin-cli
 ```
 
 初回実行時は案内に従って必要な項目を選択し、API Key を入力してインストールと設定を完了してください。
 
-設定後は、OpenClaw 内で AiToEarn の収益化タスクを直接受け取り実行できます。
+設定後は、OpenClaw 内で Geny Bee の収益化タスクを直接受け取り実行できます。
 
-<img src="presentation/openclaw-earn-demo.png" alt="OpenClaw で AiToEarn の収益化タスクを実行" width="360">
+<img src="presentation/openclaw-earn-demo.png" alt="OpenClaw で Geny Bee の収益化タスクを実行" width="360">
 
 ---
 
@@ -180,7 +180,7 @@ npx -y @aitoearn/openclaw-plugin-cli
 
 > 前提条件：[API Keyを取得済み](#get-api-key)
 
-AiToEarnはMCPプロトコルに対応するすべてのAIアシスタントで動作します。一般的なツールの設定方法：
+Geny BeeはMCPプロトコルに対応するすべてのAIアシスタントで動作します。一般的なツールの設定方法：
 
 <details open>
 <summary><b>Claude Desktop</b></summary>
@@ -190,9 +190,9 @@ AiToEarnはMCPプロトコルに対応するすべてのAIアシスタントで�
 ```json
 {
   "mcpServers": {
-    "aitoearn": {
+    "genybee": {
       "type": "http",
-      "url": "https://aitoearn.ai/api/unified/mcp",
+      "url": "https://genybee.ai/api/unified/mcp",
       "headers": {
         "x-api-key": "あなたのAPI-Key"
       }
@@ -209,7 +209,7 @@ AiToEarnはMCPプロトコルに対応するすべてのAIアシスタントで�
 CursorのMCP設定で以下を追加：
 
 ```
-MCP URL: https://aitoearn.ai/api/unified/mcp
+MCP URL: https://genybee.ai/api/unified/mcp
 認証ヘッダー: x-api-key: あなたのAPI-Key
 ```
 
@@ -222,14 +222,14 @@ MCPプロトコル対応のツールなら、2つの情報だけでOK：
 
 | 設定項目 | 値 |
 |--------|------|
-| **MCP URL** | `https://aitoearn.ai/api/unified/mcp` |
+| **MCP URL** | `https://genybee.ai/api/unified/mcp` |
 | **認証ヘッダー** | `x-api-key: あなたのAPI-Key` |
 
-SSE接続もサポート：`https://aitoearn.ai/api/unified/sse`
+SSE接続もサポート：`https://genybee.ai/api/unified/sse`
 
 </details>
 
-> 💡 自己デプロイの場合は、`aitoearn.ai`をご自身のアドレス（例：`localhost:8080`）に置き換えてください。
+> 💡 自己デプロイの場合は、`genybee.ai`をご自身のアドレス（例：`localhost:8080`）に置き換えてください。
 
 ---
 
@@ -237,11 +237,11 @@ SSE接続もサポート：`https://aitoearn.ai/api/unified/sse`
 
 > 前提条件：[Docker](https://docs.docker.com/get-docker/)がインストール済み
 
-自分のサーバーでAiToEarnを運用したいチーム向け。3つのコマンドで完了、データベースの手動インストール不要：
+自分のサーバーでGeny Beeを運用したいチーム向け。3つのコマンドで完了、データベースの手動インストール不要：
 
 ```bash
-git clone https://github.com/yikart/AiToEarn.git
-cd AiToEarn
+git clone https://github.com/yikart/Geny Bee.git
+cd Geny Bee
 docker compose up -d
 ```
 
@@ -249,17 +249,17 @@ docker compose up -d
 
 #### Relayの設定（強く推奨）
 
-> **なぜRelayが必要？** コンテンツを公開するにはソーシャルメディアアカウント（TikTok、Instagram、YouTubeなど）へのログインが必要で、これらのプラットフォームのOAuthログインには開発者認証情報が必要です。Relayを設定すれば、公式aitoearn.aiの認証情報を直接借用して認証を完了できるため、**各プラットフォームで開発者アカウントを申請する必要がありません**。
+> **なぜRelayが必要？** コンテンツを公開するにはソーシャルメディアアカウント（TikTok、Instagram、YouTubeなど）へのログインが必要で、これらのプラットフォームのOAuthログインには開発者認証情報が必要です。Relayを設定すれば、公式genybee.aiの認証情報を直接借用して認証を完了できるため、**各プラットフォームで開発者アカウントを申請する必要がありません**。
 
-`docker-compose.yml`の`aitoearn-server`サービスに以下を追加（API Keyの取得方法は[上記](#get-api-key)を参照）：
+`docker-compose.yml`の`genybee-server`サービスに以下を追加（API Keyの取得方法は[上記](#get-api-key)を参照）：
 
 ```yaml
-RELAY_SERVER_URL: https://aitoearn.ai/api
+RELAY_SERVER_URL: https://genybee.ai/api
 RELAY_API_KEY: あなたのAPI-Key
 RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 ```
 
-その後再起動：`docker compose restart aitoearn-server`
+その後再起動：`docker compose restart genybee-server`
 
 > 📖 完全なデプロイガイド（本番環境設定、AIサービス、OAuth、ストレージなど）：[DOCKER_DEPLOYMENT_EN.md](DOCKER_DEPLOYMENT_EN.md)を参照。
 
@@ -276,17 +276,17 @@ Dockerを使用してMongoDB/Redisを実行するか、設定ファイルで独�
 #### 1. バックエンドサービスを起動
 
 ```bash
-cd project/aitoearn-backend
+cd project/genybee-backend
 pnpm install
 # ローカル開発用設定ファイルをコピー
-cp apps/aitoearn-ai/config/config.js apps/aitoearn-ai/config/local.config.js
-cp apps/aitoearn-server/config/config.js apps/aitoearn-server/config/local.config.js
-pnpm nx serve aitoearn-ai
+cp apps/genybee-ai/config/config.js apps/genybee-ai/config/local.config.js
+cp apps/genybee-server/config/config.js apps/genybee-server/config/local.config.js
+pnpm nx serve genybee-ai
 # 別のターミナルで
-pnpm nx serve aitoearn-server
+pnpm nx serve genybee-server
 ```
 
-#### 2. フロントエンド `aitoearn-web` を起動
+#### 2. フロントエンド `genybee-web` を起動
 
 ```bash
 pnpm install
@@ -300,10 +300,10 @@ pnpm run dev
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/yikart/AttAiToEarn.git
+git clone https://github.com/yikart/AttGeny Bee.git
 
 # ディレクトリに移動
-cd AttAiToEarn
+cd AttGeny Bee
 
 # 依存関係をインストール
 npm install
@@ -315,7 +315,7 @@ npm run rebuild
 npm run dev
 ```
 
-ElectronプロジェクトはAiToEarnのデスクトップクライアントを提供します。
+ElectronプロジェクトはGeny Beeのデスクトップクライアントを提供します。
 
 </details>
 
@@ -325,7 +325,7 @@ ElectronプロジェクトはAiToEarnのデスクトップクライアントを�
 
 ## お問い合わせ
 
-利用中に困ったこと、使い方の質問、不具合がある場合は、まず [GitHub Issues](https://github.com/yikart/AiToEarn/issues) でご連絡ください。内容を一元管理し、順番に対応できます。
+利用中に困ったこと、使い方の質問、不具合がある場合は、まず [GitHub Issues](https://github.com/yikart/Geny Bee/issues) でご連絡ください。内容を一元管理し、順番に対応できます。
 
 - Telegram: [https://t.me/harryyyy2025](https://t.me/harryyyy2025)
 - WeChat：QRコードをスキャンして追加

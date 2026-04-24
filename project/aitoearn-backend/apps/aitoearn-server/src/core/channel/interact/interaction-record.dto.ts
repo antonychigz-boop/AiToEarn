@@ -1,4 +1,4 @@
-import { AccountType } from '@yikart/aitoearn-server-client'
+import { AccountType } from '@yikart/genybee-server-client'
 import { createZodDto } from '@yikart/common'
 import { z } from 'zod'
 

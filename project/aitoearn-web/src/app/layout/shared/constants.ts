@@ -7,7 +7,7 @@
 export const GITHUB_REPO = 'yikart/AiToEarn'
 
 /** 文档网站地址 */
-export const DOCS_URL = 'https://docs.aitoearn.ai'
+export const DOCS_URL = 'https://docs.genybee.ai'
 
 /**
  * 导航菜单分组配置

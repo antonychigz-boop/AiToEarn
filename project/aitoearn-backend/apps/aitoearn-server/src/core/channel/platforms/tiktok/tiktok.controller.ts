@@ -12,7 +12,7 @@ import {
 } from '@nestjs/common'
 import { FileInterceptor } from '@nestjs/platform-express'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, Public, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, Public, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, AppException, ResponseCode, SkipResponseInterceptor } from '@yikart/common'
 import { Response } from 'express'
 import { PublishingService } from '../../publishing/publishing.service'

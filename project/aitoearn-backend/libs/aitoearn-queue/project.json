@@ -1,7 +1,7 @@
 {
-  "name": "aitoearn-queue",
+  "name": "genybee-queue",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "libs/aitoearn-queue/src",
+  "sourceRoot": "libs/genybee-queue/src",
   "projectType": "library",
   "release": {
     "version": {
@@ -16,11 +16,11 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/libs/aitoearn-queue",
-        "tsConfig": "libs/aitoearn-queue/tsconfig.lib.json",
-        "packageJson": "libs/aitoearn-queue/package.json",
-        "main": "libs/aitoearn-queue/src/index.ts",
-        "assets": ["libs/aitoearn-queue/*.md"]
+        "outputPath": "dist/libs/genybee-queue",
+        "tsConfig": "libs/genybee-queue/tsconfig.lib.json",
+        "packageJson": "libs/genybee-queue/package.json",
+        "main": "libs/genybee-queue/src/index.ts",
+        "assets": ["libs/genybee-queue/*.md"]
       }
     },
     "nx-release-publish": {

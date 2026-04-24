@@ -11,7 +11,7 @@ import { ContentModule } from '../content/content.module'
 @Module({
   imports: [
     McpModule.forRoot({
-      name: 'aitoearn',
+      name: 'genybee',
       version: '1.0.0',
       apiPrefix: 'unified',
       decorators: [ApiTags('MCP/Unified')],

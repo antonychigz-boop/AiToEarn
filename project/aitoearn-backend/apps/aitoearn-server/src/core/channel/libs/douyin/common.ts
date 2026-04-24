@@ -82,5 +82,5 @@ export function getZhFileUrl(url: string): string {
   if (!url)
     return url
   const urlObj = new URL(url)
-  return `https://assets.aitoearn.cn${urlObj.pathname}${urlObj.search}`
+  return `https://assets.genybee.cn${urlObj.pathname}${urlObj.search}`
 }

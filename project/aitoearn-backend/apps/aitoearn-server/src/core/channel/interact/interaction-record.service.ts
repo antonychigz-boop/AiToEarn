@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common'
-import { AccountType } from '@yikart/aitoearn-server-client'
+import { AccountType } from '@yikart/genybee-server-client'
 import { InteractionRecord, InteractionRecordRepository } from '@yikart/channel-db'
 import { TableDto } from '@yikart/common'
 import { AddInteractionRecordDto } from './interaction-record.dto'

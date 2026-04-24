@@ -3,7 +3,7 @@ import {
   WorkerHost,
 } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { NotificationData, QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { NotificationData, QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { Job } from 'bullmq'
 import { NotificationService } from './notification.service'
 

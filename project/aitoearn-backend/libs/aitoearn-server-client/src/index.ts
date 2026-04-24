@@ -1,4 +1,4 @@
-export * from './aitoearn-server-client.config'
-export * from './aitoearn-server-client.module'
-export * from './aitoearn-server-client.service'
+export * from './genybee-server-client.config'
+export * from './genybee-server-client.module'
+export * from './genybee-server-client.service'
 export * from './interfaces'

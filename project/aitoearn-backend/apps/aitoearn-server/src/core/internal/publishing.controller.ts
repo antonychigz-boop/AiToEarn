@@ -6,7 +6,7 @@ import {
   Patch,
   Post,
 } from '@nestjs/common'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { PublishRecord } from '@yikart/mongodb'
 import { PublishingInternalService } from './provider/publishing.service'

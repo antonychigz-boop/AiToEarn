@@ -20,11 +20,11 @@ origin: custom
 
 | Service | OpenAPI 文件 | 源码路径 | 文档目录 |
 |---------|-------------|---------|---------|
-| `ai` | `openapi/aitoearn-ai.yaml` | `apps/aitoearn-ai/src/core/` | `docs/ai-service/` |
-| `server` | `openapi/aitoearn-server.yaml` | `apps/aitoearn-server/src/` | `docs/server/` |
-| `payment` | `openapi/aitoearn-payment.yaml` | `apps/aitoearn-payment/src/` | `docs/payment/` |
-| `task` | `openapi/aitoearn-task.yaml` | `apps/aitoearn-task/src/` | `docs/task/` |
-| `admin` | `openapi/aitoearn-admin-server.yaml` | `apps/aitoearn-admin-server/src/` | `docs/admin/` |
+| `ai` | `openapi/genybee-ai.yaml` | `apps/genybee-ai/src/core/` | `docs/ai-service/` |
+| `server` | `openapi/genybee-server.yaml` | `apps/genybee-server/src/` | `docs/server/` |
+| `payment` | `openapi/genybee-payment.yaml` | `apps/genybee-payment/src/` | `docs/payment/` |
+| `task` | `openapi/genybee-task.yaml` | `apps/genybee-task/src/` | `docs/task/` |
+| `admin` | `openapi/genybee-admin-server.yaml` | `apps/genybee-admin-server/src/` | `docs/admin/` |
 
 ---
 

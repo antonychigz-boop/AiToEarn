@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common'
-import { AiService, UserChatCompletionDto } from '@yikart/aitoearn-ai-client'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { AiService, UserChatCompletionDto } from '@yikart/genybee-ai-client'
+import { QueueService } from '@yikart/genybee-queue'
 import { EngagementTargetScope, EngagementTaskStatus, EngagementTaskType } from '@yikart/channel-db'
 import { AppException, ResponseCode, UserType } from '@yikart/common'
 import { RelayAccountException } from '../../relay/relay-account.exception'

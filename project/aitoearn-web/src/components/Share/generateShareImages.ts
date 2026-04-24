@@ -137,7 +137,7 @@ async function generateImageFromAllMessages(
     )
 
     const appTitle = options?.appTitle || 'AiToEarn'
-    const appUrl = options?.appUrl || 'https://aitoearn.ai'
+    const appUrl = options?.appUrl || 'https://genybee.ai'
     const shareUrl = options?.shareUrl
     const expiresAt = options?.expiresAt
 

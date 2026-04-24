@@ -1,7 +1,7 @@
 {
-  "name": "aitoearn-server-client",
+  "name": "genybee-server-client",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "libs/aitoearn-server-client/src",
+  "sourceRoot": "libs/genybee-server-client/src",
   "projectType": "library",
   "release": {
     "version": {
@@ -16,11 +16,11 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/libs/aitoearn-server-client",
-        "tsConfig": "libs/aitoearn-server-client/tsconfig.lib.json",
-        "packageJson": "libs/aitoearn-server-client/package.json",
-        "main": "libs/aitoearn-server-client/src/index.ts",
-        "assets": ["libs/aitoearn-server-client/*.md"]
+        "outputPath": "dist/libs/genybee-server-client",
+        "tsConfig": "libs/genybee-server-client/tsconfig.lib.json",
+        "packageJson": "libs/genybee-server-client/package.json",
+        "main": "libs/genybee-server-client/src/index.ts",
+        "assets": ["libs/genybee-server-client/*.md"]
       }
     },
     "nx-release-publish": {

@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { AccountType, PublishType } from '@yikart/aitoearn-server-client'
+import { AccountType, PublishType } from '@yikart/genybee-server-client'
 import { AppException, ResponseCode } from '@yikart/common'
 import { PlatformBaseService } from '../base.service'
 

@@ -1,7 +1,7 @@
 {
-  "name": "aitoearn-ai",
+  "name": "genybee-ai",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "apps/aitoearn-ai/src",
+  "sourceRoot": "apps/genybee-ai/src",
   "projectType": "application",
   "tags": [],
   "targets": {
@@ -9,15 +9,15 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apps/aitoearn-ai",
-        "tsConfig": "apps/aitoearn-ai/tsconfig.app.json",
-        "packageJson": "apps/aitoearn-ai/package.json",
-        "main": "apps/aitoearn-ai/src/main.ts",
+        "outputPath": "dist/apps/genybee-ai",
+        "tsConfig": "apps/genybee-ai/tsconfig.app.json",
+        "packageJson": "apps/genybee-ai/package.json",
+        "main": "apps/genybee-ai/src/main.ts",
         "assets": [
-          "apps/aitoearn-ai/*.md",
+          "apps/genybee-ai/*.md",
           {
             "glob": "**/*",
-            "input": "apps/aitoearn-ai/src/core/agent/skills",
+            "input": "apps/genybee-ai/src/core/agent/skills",
             "output": "src/core/agent/skills"
           }
         ],
@@ -30,8 +30,8 @@
       "cache": true,
       "executor": "@nx/js:prune-lockfile",
       "outputs": [
-        "{workspaceRoot}/dist/apps/aitoearn-ai/package.json",
-        "{workspaceRoot}/dist/apps/aitoearn-ai/pnpm-lock.yaml"
+        "{workspaceRoot}/dist/apps/genybee-ai/package.json",
+        "{workspaceRoot}/dist/apps/genybee-ai/pnpm-lock.yaml"
       ],
       "options": {
         "buildTarget": "build"
@@ -43,29 +43,29 @@
       "defaultConfiguration": "local",
       "dependsOn": ["build"],
       "options": {
-        "buildTarget": "aitoearn-ai:build",
+        "buildTarget": "genybee-ai:build",
         "runBuildTargetDependencies": false
       },
       "configurations": {
         "local": {
-          "buildTarget": "aitoearn-ai:build:development",
+          "buildTarget": "genybee-ai:build:development",
           "args": [
             "-c",
-            "{workspaceRoot}/apps/aitoearn-ai/config/local.config.js"
+            "{workspaceRoot}/apps/genybee-ai/config/local.config.js"
           ]
         },
         "dev": {
-          "buildTarget": "aitoearn-ai:build:development",
+          "buildTarget": "genybee-ai:build:development",
           "args": [
             "-c",
-            "{workspaceRoot}/apps/aitoearn-ai/config/dev.config.js"
+            "{workspaceRoot}/apps/genybee-ai/config/dev.config.js"
           ]
         },
         "prod": {
-          "buildTarget": "aitoearn-ai:build:production",
+          "buildTarget": "genybee-ai:build:production",
           "args": [
             "-c",
-            "{workspaceRoot}/apps/aitoearn-ai/config/prod.config.js"
+            "{workspaceRoot}/apps/genybee-ai/config/prod.config.js"
           ]
         }
       }

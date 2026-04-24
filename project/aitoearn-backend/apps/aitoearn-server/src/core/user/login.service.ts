@@ -64,7 +64,7 @@ export class LoginService {
       //     code,
       //   },
       //   subject: 'AiToEarn Verification Code',
-      //   from_email: 'noreply@tx.aitoearn.ai',
+      //   from_email: 'noreply@tx.genybee.ai',
       // })
       // return res
 
@@ -102,7 +102,7 @@ export class LoginService {
       //     code,
       //   },
       //   subject: 'AiToEarn Verification Code',
-      //   from_email: 'noreply@tx.aitoearn.ai',
+      //   from_email: 'noreply@tx.genybee.ai',
       // })
       // return res
 

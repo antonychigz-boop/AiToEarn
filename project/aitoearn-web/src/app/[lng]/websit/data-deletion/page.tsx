@@ -80,7 +80,7 @@ export default function DataDeletionPage() {
                 <p className={styles.contactText}>
                   <strong>Email:</strong>
                   {' '}
-                  metat@aitoearning.com
+                  metat@genybeeing.com
                 </p>
               </div>
             </section>

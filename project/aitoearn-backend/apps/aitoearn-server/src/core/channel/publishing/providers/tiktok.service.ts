@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { PublishStatus } from '@yikart/aitoearn-server-client'
+import { PublishStatus } from '@yikart/genybee-server-client'
 import { AssetsService } from '@yikart/assets'
 import { PublishRecord } from '@yikart/mongodb'
 import { chunkedDownloadFile, getFileTypeFromUrl, getRemoteFileSize } from '../../../../common/utils/file.util'

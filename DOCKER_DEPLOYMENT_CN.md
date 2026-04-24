@@ -1,6 +1,6 @@
-# AiToEarn Docker 部署指南
+# Geny Bee Docker 部署指南
 
-本指南帮助你使用 Docker Compose 快速部署完整的 AiToEarn 应用。
+本指南帮助你使用 Docker Compose 快速部署完整的 Geny Bee 应用。
 
 ## 服务架构
 
@@ -28,9 +28,9 @@
 | 服务 | 说明 | 端口 |
 |------|------|------|
 | **Nginx** | 反向代理，统一入口 | 8080 (对外) |
-| **aitoearn-web** | Next.js 前端 | 3000 (内部) |
-| **aitoearn-server** | NestJS 主后端 API | 3002 (内部) |
-| **aitoearn-ai** | NestJS AI 服务 | 3010 (内部) |
+| **genybee-web** | Next.js 前端 | 3000 (内部) |
+| **genybee-server** | NestJS 主后端 API | 3002 (内部) |
+| **genybee-ai** | NestJS AI 服务 | 3010 (内部) |
 | **MongoDB** | 数据库 | 27017 |
 | **Redis** | 缓存/队列 | 6379 |
 | **RustFS** | S3 兼容对象存储 | 9000 (API) / 9001 (控制台) |
@@ -53,13 +53,13 @@ docker compose version
 
 ## 🚀 3 分钟快速启动
 
-只需 3 步，即可在本地跑起完整的 AiToEarn。
+只需 3 步，即可在本地跑起完整的 Geny Bee。
 
 ### 第 1 步：克隆并启动
 
 ```bash
-git clone https://github.com/yikart/AiToEarn.git
-cd AiToEarn
+git clone https://github.com/yikart/Geny Bee.git
+cd Geny Bee
 docker compose up -d
 ```
 
@@ -75,18 +75,18 @@ docker compose up -d
 
 > **为什么要配 Relay？**
 >
-> AiToEarn 需要登录你的社交媒体账号（抖音、小红书、TikTok 等）才能发布内容。这些平台要求 OAuth 开发者凭据才能授权登录。
+> Geny Bee 需要登录你的社交媒体账号（抖音、小红书、TikTok 等）才能发布内容。这些平台要求 OAuth 开发者凭据才能授权登录。
 >
 > - **不配 Relay**：你需要自己去十几个平台逐一申请开发者账号，获取 client_id/secret，非常麻烦。
-> - **配了 Relay**：借用官方 aitoearn.ai 的凭据完成授权，**一个 API Key 搞定所有平台**。
+> - **配了 Relay**：借用官方 genybee.ai 的凭据完成授权，**一个 API Key 搞定所有平台**。
 
 **配置方法**：
 
-1. 在 [aitoearn.ai](https://aitoearn.ai)（国际）或 [aitoearn.cn](https://aitoearn.cn)（中国）注册登录，进入 **设置 → API Key**，创建一个 API Key
-2. 编辑 `docker-compose.yml`，在 `aitoearn-server` 服务的 `environment` 中添加：
+1. 在 [genybee.ai](https://genybee.ai)（国际）或 [genybee.cn](https://genybee.cn)（中国）注册登录，进入 **设置 → API Key**，创建一个 API Key
+2. 编辑 `docker-compose.yml`，在 `genybee-server` 服务的 `environment` 中添加：
 
 ```yaml
-RELAY_SERVER_URL: https://aitoearn.ai/api
+RELAY_SERVER_URL: https://genybee.ai/api
 RELAY_API_KEY: 你的API-Key
 RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 ```
@@ -94,10 +94,10 @@ RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 3. 重启服务：
 
 ```bash
-docker compose restart aitoearn-server
+docker compose restart genybee-server
 ```
 
-**到这里，你已经可以正常使用 AiToEarn 了！** 🎉
+**到这里，你已经可以正常使用 Geny Bee 了！** 🎉
 
 以下是进阶配置，只在需要时参考。
 
@@ -111,14 +111,14 @@ docker compose restart aitoearn-server
 
 **推荐使用 [new-api](https://github.com/Calcium-Ion/new-api) 或 [one-api](https://github.com/songquanpeng/one-api) 等中继服务**，一个地址统一管理 OpenAI、Claude、Gemini 等所有模型。
 
-在 `docker-compose.yml` 中配置（`aitoearn-ai` 和 `aitoearn-server` 两个服务都需要）：
+在 `docker-compose.yml` 中配置（`genybee-ai` 和 `genybee-server` 两个服务都需要）：
 
 ```yaml
 OPENAI_BASE_URL: https://your-new-api-host/v1
 OPENAI_API_KEY: sk-your-new-api-key
 ```
 
-配置好环境变量后，还需要确认 `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` 中的模型配置与你的 API 服务匹配（详见下方 [AI 服务与模型配置](#ai-服务与模型配置)），然后重启服务：
+配置好环境变量后，还需要确认 `project/genybee-backend/apps/genybee-ai/config/config.js` 中的模型配置与你的 API 服务匹配（详见下方 [AI 服务与模型配置](#ai-服务与模型配置)），然后重启服务：
 
 ```bash
 docker compose up -d
@@ -137,27 +137,27 @@ MONGO_INITDB_ROOT_PASSWORD: your-secure-password
 # 2. redis 服务 — 修改 Redis 密码
 command: redis-server --requirepass your-secure-password
 
-# 3. aitoearn-ai 服务
+# 3. genybee-ai 服务
 MONGODB_PASSWORD: your-secure-password        # 与 MongoDB 密码一致
 REDIS_PASSWORD: your-secure-password          # 与 Redis 密码一致
 JWT_SECRET: your-random-jwt-secret
 INTERNAL_TOKEN: your-random-internal-token
 
-# 4. aitoearn-server 服务（须与 aitoearn-ai 保持一致）
+# 4. genybee-server 服务（须与 genybee-ai 保持一致）
 MONGODB_PASSWORD: your-secure-password
 REDIS_PASSWORD: your-secure-password
-JWT_SECRET: your-random-jwt-secret            # 须与 aitoearn-ai 一致
-INTERNAL_TOKEN: your-random-internal-token    # 须与 aitoearn-ai 一致
+JWT_SECRET: your-random-jwt-secret            # 须与 genybee-ai 一致
+INTERNAL_TOKEN: your-random-internal-token    # 须与 genybee-ai 一致
 APP_DOMAIN: your-domain.com                   # 改为你的公网域名
 ```
 
-> ⚠️ MongoDB 密码出现在 `mongodb`、`aitoearn-ai`、`aitoearn-server` 三个服务中，修改时必须同步更新。
+> ⚠️ MongoDB 密码出现在 `mongodb`、`genybee-ai`、`genybee-server` 三个服务中，修改时必须同步更新。
 
 ### 第三方平台 OAuth 配置（可选）
 
 > 如果你已经配置了 Relay，以下内容**可以跳过**。只有不使用 Relay、需要直接对接各平台 OAuth 的用户才需要配置。
 
-在 `docker-compose.yml` 的 `aitoearn-server` 服务中按需配置：
+在 `docker-compose.yml` 的 `genybee-server` 服务中按需配置：
 
 | 平台 | 变量 | 开发者后台 |
 |------|------|-----------|
@@ -194,12 +194,12 @@ Docker Compose 内置了 [RustFS](https://github.com/rustfs/rustfs) 作为 S3 �
 
 1. `docker-compose.yml` 中 `rustfs` 服务的 `RUSTFS_ACCESS_KEY` 和 `RUSTFS_SECRET_KEY`
 2. `docker-compose.yml` 中 `rustfs-init` 服务的 `entrypoint` 命令
-3. `docker-compose.yml` 中 `aitoearn-ai` 和 `aitoearn-server` 服务的 `ASSETS_CONFIG`
+3. `docker-compose.yml` 中 `genybee-ai` 和 `genybee-server` 服务的 `ASSETS_CONFIG`
 
 `ASSETS_CONFIG` 格式（JSON），两个服务都需要设置：
 
 ```yaml
-ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"aitoearn","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
+ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"genybee","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
 ```
 
 使用 AWS S3 示例：
@@ -214,8 +214,8 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 | 变量 | 所属服务 | 说明 | 获取方式 |
 |------|----------|------|----------|
-| `MAIL_USER` / `MAIL_PASS` | aitoearn-server | SMTP 邮件服务 | 你的 SMTP 服务商 |
-| `ALI_SMS_ACCESS_KEY_ID` 等 4 项 | aitoearn-server | 阿里云短信 | https://dysms.console.aliyun.com |
+| `MAIL_USER` / `MAIL_PASS` | genybee-server | SMTP 邮件服务 | 你的 SMTP 服务商 |
+| `ALI_SMS_ACCESS_KEY_ID` 等 4 项 | genybee-server | 阿里云短信 | https://dysms.console.aliyun.com |
 
 ---
 
@@ -223,7 +223,7 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 ### 自动登录
 
-自动登录默认已启用。首次启动时，`aitoearn-init` 服务会生成管理员 token 并保存到共享卷中，`aitoearn-web` 服务自动读取该 token 完成登录。
+自动登录默认已启用。首次启动时，`genybee-init` 服务会生成管理员 token 并保存到共享卷中，`genybee-web` 服务自动读取该 token 完成登录。
 
 ### 镜像拉取策略
 
@@ -235,8 +235,8 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 | 变量 | 所属服务 | 默认值 |
 |------|----------|--------|
-| `SERVER_URL` | aitoearn-ai | `http://aitoearn-server:3002` |
-| `AI_URL` | aitoearn-server | `http://aitoearn-ai:3010` |
+| `SERVER_URL` | genybee-ai | `http://genybee-server:3002` |
+| `AI_URL` | genybee-server | `http://genybee-ai:3010` |
 
 ### 配置文件
 
@@ -244,8 +244,8 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 | 文件 | 挂载到 | 说明 |
 |------|--------|------|
-| `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` | aitoearn-ai:/app/config.js | AI 服务配置 |
-| `project/aitoearn-backend/apps/aitoearn-server/config/config.js` | aitoearn-server:/app/config.js | 后端配置 |
+| `project/genybee-backend/apps/genybee-ai/config/config.js` | genybee-ai:/app/config.js | AI 服务配置 |
+| `project/genybee-backend/apps/genybee-server/config/config.js` | genybee-server:/app/config.js | 后端配置 |
 
 ---
 
@@ -258,26 +258,26 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 | 变量 | 所属服务 | 说明 | 默认值 |
 |------|----------|------|--------|
 | `MONGO_INITDB_ROOT_PASSWORD` | mongodb | MongoDB root 密码 | `password` |
-| `MONGODB_PASSWORD` | aitoearn-ai, aitoearn-server | MongoDB 连接密码 | `password` |
-| `REDIS_PASSWORD` | aitoearn-ai, aitoearn-server | Redis 密码 | `password` |
-| `JWT_SECRET` | aitoearn-ai, aitoearn-server | JWT 签名密钥 | `change-this-jwt-secret` |
-| `INTERNAL_TOKEN` | aitoearn-ai, aitoearn-server | 内部服务通信 token | `change-this-secret-token` |
-| `APP_DOMAIN` | aitoearn-server | 应用域名 | `localhost` |
-| `ASSETS_CONFIG` | aitoearn-ai, aitoearn-server | 资源存储配置（JSON） | 内置 RustFS 配置 |
+| `MONGODB_PASSWORD` | genybee-ai, genybee-server | MongoDB 连接密码 | `password` |
+| `REDIS_PASSWORD` | genybee-ai, genybee-server | Redis 密码 | `password` |
+| `JWT_SECRET` | genybee-ai, genybee-server | JWT 签名密钥 | `change-this-jwt-secret` |
+| `INTERNAL_TOKEN` | genybee-ai, genybee-server | 内部服务通信 token | `change-this-secret-token` |
+| `APP_DOMAIN` | genybee-server | 应用域名 | `localhost` |
+| `ASSETS_CONFIG` | genybee-ai, genybee-server | 资源存储配置（JSON） | 内置 RustFS 配置 |
 
 ### Relay 中继
 
 | 变量 | 所属服务 | 说明 |
 |------|----------|------|
-| `RELAY_SERVER_URL` | aitoearn-server | 中继服务器地址（`https://aitoearn.ai/api`） |
-| `RELAY_API_KEY` | aitoearn-server | 你的 API Key |
-| `RELAY_CALLBACK_URL` | aitoearn-server | OAuth 回调地址（`http://127.0.0.1:8080/api/plat/relay-callback`） |
+| `RELAY_SERVER_URL` | genybee-server | 中继服务器地址（`https://genybee.ai/api`） |
+| `RELAY_API_KEY` | genybee-server | 你的 API Key |
+| `RELAY_CALLBACK_URL` | genybee-server | OAuth 回调地址（`http://127.0.0.1:8080/api/plat/relay-callback`） |
 
 ### AI 服务与模型配置
 
-AI 变量配置在 `aitoearn-ai` 服务中（部分变量 `aitoearn-server` 也需要，下文会标注）。默认的占位密钥允许应用正常启动，但 AI 功能需要填入真实密钥才能使用。
+AI 变量配置在 `genybee-ai` 服务中（部分变量 `genybee-server` 也需要，下文会标注）。默认的占位密钥允许应用正常启动，但 AI 功能需要填入真实密钥才能使用。
 
-模型定义在 `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` 的 `ai.models` 中，可自行增删改模型。所有模型定价必须设置为 `0`。修改后需重启服务生效：`docker compose restart aitoearn-ai`。
+模型定义在 `project/genybee-backend/apps/genybee-ai/config/config.js` 的 `ai.models` 中，可自行增删改模型。所有模型定价必须设置为 `0`。修改后需重启服务生效：`docker compose restart genybee-ai`。
 
 #### OpenAI / 中转服务
 
@@ -285,8 +285,8 @@ AI 变量配置在 `aitoearn-ai` 服务中（部分变量 `aitoearn-server` 也�
 
 | 变量 | 说明 | 默认值 |
 |------|------|--------|
-| `OPENAI_API_KEY` | API 密钥（`aitoearn-ai` + `aitoearn-server` 都需要） | `sk-placeholder` |
-| `OPENAI_BASE_URL` | API 地址（`aitoearn-ai` + `aitoearn-server` 都需要） | `https://api.openai.com/v1` |
+| `OPENAI_API_KEY` | API 密钥（`genybee-ai` + `genybee-server` 都需要） | `sk-placeholder` |
+| `OPENAI_BASE_URL` | API 地址（`genybee-ai` + `genybee-server` 都需要） | `https://api.openai.com/v1` |
 
 **内置模型：**
 
