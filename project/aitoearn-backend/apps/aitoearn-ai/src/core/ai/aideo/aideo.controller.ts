@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, UserType, ZodValidationPipe } from '@yikart/common'
 import {
   ListAideoTasksQueryDto,

@@ -15,7 +15,7 @@
  */
 import { OnWorkerEvent, WorkerHost } from '@nestjs/bullmq'
 import { Inject, Logger } from '@nestjs/common'
-import { QueueName, QueueProcessor } from '@yikart/aitoearn-queue'
+import { QueueName, QueueProcessor } from '@yikart/genybee-queue'
 import { AccountType, getErrorMessage, getErrorStack } from '@yikart/common'
 import { PublishStatus } from '@yikart/mongodb'
 import { Job } from 'bullmq'

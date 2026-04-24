@@ -1,5 +1,5 @@
 import { Inject, Injectable, Logger } from '@nestjs/common'
-import { AccountType } from '@yikart/aitoearn-server-client'
+import { AccountType } from '@yikart/genybee-server-client'
 import { OAuth2CredentialRepository } from '@yikart/channel-db'
 import { RedisService } from '@yikart/redis'
 import { ChannelRedisKeys } from '../channel.constants'

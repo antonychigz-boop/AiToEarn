@@ -1,6 +1,6 @@
 import type { Locale } from '@yikart/common'
 import { Injectable, Logger } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { QueueService } from '@yikart/genybee-queue'
 import { AppException, getLocale, ResponseCode } from '@yikart/common'
 import { MaterialGroupRepository, MediaGroupRepository, User, UserAiInfo, UserRepository, UserStatus, UserType } from '@yikart/mongodb'
 import { PsChannel, RedisPubSubService, RedisService } from '@yikart/redis'

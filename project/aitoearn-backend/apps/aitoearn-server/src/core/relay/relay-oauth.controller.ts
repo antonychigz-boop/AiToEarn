@@ -1,6 +1,6 @@
 import { Body, Controller, Post, Query, Render } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Public } from '@yikart/aitoearn-auth'
+import { Public } from '@yikart/genybee-auth'
 import { ApiDoc, AppException, ResponseCode } from '@yikart/common'
 import { AccountStatus } from '@yikart/mongodb'
 import { RedisService } from '@yikart/redis'

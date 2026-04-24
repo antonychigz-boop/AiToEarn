@@ -2,25 +2,25 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "aitoearn-web",
+      "name": "genybee-web",
       "runtimeExecutable": "pnpm",
       "runtimeArgs": ["run", "dev"],
       "port": 6060,
-      "cwd": "project/aitoearn-web"
+      "cwd": "project/genybee-web"
     },
     {
-      "name": "aitoearn-server",
+      "name": "genybee-server",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["nx", "serve", "aitoearn-server"],
+      "runtimeArgs": ["nx", "serve", "genybee-server"],
       "port": 3002,
-      "cwd": "project/aitoearn-backend"
+      "cwd": "project/genybee-backend"
     },
     {
-      "name": "aitoearn-ai",
+      "name": "genybee-ai",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["nx", "serve", "aitoearn-ai"],
+      "runtimeArgs": ["nx", "serve", "genybee-ai"],
       "port": 3010,
-      "cwd": "project/aitoearn-backend"
+      "cwd": "project/genybee-backend"
     }
   ]
 }

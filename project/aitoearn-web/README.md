@@ -1,13 +1,13 @@
-# Aitoearn-website
+# Geny Bee-website
 
 ## Address
 
-https://aitoearn.ai
+https://genybee.ai
 
 
-# AiToEarn — The Best Open-Source AI Content Growth & Monetization Platform
+# Geny Bee — The Best Open-Source AI Content Growth & Monetization Platform
 
-## AiToEarn 的核心是Agent（Content Agent）。
+## Geny Bee 的核心是Agent（Content Agent）。
 
 每一个 Agent 都代表一位“可配置、可持续工作的 AI 创作者”，负责从内容生成到发布的完整流程。
 
@@ -32,14 +32,14 @@ X（Twitter） / Facebook / LinkedIn
 
 # 文档与资源
 
-官方在线文档（帮助中心）：https://docs.aitoearn.ai/
+官方在线文档（帮助中心）：https://docs.genybee.ai/
 
-官方网站： https://aitoearn.ai/
+官方网站： https://genybee.ai/
 
 
 # 前端项目架构与技术栈
 
-本项目是 AiToEarn 官网 / Web 应用前端，基于 Next.js 14（App Router） 构建，围绕 Agent 驱动的内容创作与发布流程 进行模块化设计。
+本项目是 Geny Bee 官网 / Web 应用前端，基于 Next.js 14（App Router） 构建，围绕 Agent 驱动的内容创作与发布流程 进行模块化设计。
 
 整体目标是：
 

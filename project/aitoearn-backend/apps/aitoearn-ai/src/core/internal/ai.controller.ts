@@ -4,7 +4,7 @@ import {
   Post,
 } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc, UserType } from '@yikart/common'
 import { ChatCompletionVo, ChatService, UserChatCompletionDto } from '../ai/chat'
 import { AsyncTaskResponseVo, ImageResponseVo, ImageService, TaskStatusResponseVo } from '../ai/image'

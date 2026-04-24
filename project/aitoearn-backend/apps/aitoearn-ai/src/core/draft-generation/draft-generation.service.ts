@@ -2,7 +2,7 @@ import { McpServerConfig } from '@anthropic-ai/claude-agent-sdk'
 import { AIMessage, HumanMessage } from '@langchain/core/messages'
 import { ChatGoogleGenerativeAI } from '@langchain/google-genai'
 import { Injectable, Logger, OnModuleDestroy } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { QueueService } from '@yikart/genybee-queue'
 import { AssetsService, VideoMetadataService } from '@yikart/assets'
 import { AccountType, AppException, FileUtil, getErrorMessage, poll, ResponseCode, retry, UserType } from '@yikart/common'
 import {

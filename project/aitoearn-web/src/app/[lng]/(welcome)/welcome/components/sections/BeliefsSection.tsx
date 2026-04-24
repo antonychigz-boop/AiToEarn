@@ -136,7 +136,7 @@ export function BeliefsSection() {
           subtitle={t('guides.subtitle')}
           items={features}
           actionLink={{
-            href: 'https://docs.aitoearn.ai/',
+            href: 'https://docs.genybee.ai/',
             text: t('guides.viewDocs'),
           }}
         />

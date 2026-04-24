@@ -8,7 +8,7 @@ import {
   Post,
 } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { AccountGroupService } from '../account/account-group.service'
 import { AccountIdDto, AccountListByIdsDto, AccountListByParamDto, AccountListByTypesDto, CreateAccountDto, UpdateAccountDto, UpdateAccountStatisticsDto, UpdateAccountStatusDto } from '../account/account.dto'

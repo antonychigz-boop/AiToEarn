@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Query } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, TableDto } from '@yikart/common'
 import { AddInteractionRecordDto, InteractionRecordListDto } from './interaction-record.dto'
 import { InteractionRecordService } from './interaction-record.service'

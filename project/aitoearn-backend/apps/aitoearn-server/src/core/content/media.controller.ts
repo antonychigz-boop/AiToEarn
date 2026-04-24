@@ -16,7 +16,7 @@ import {
   Query,
 } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, AppException, FileUtil, ResponseCode, TableDto } from '@yikart/common'
 import { Media } from '@yikart/mongodb'
 import { AddUseCountOfListDto, CreateMediaDto, MediaFilterDto, MediaFilterSchema, MediaIdsDto } from './media.dto'

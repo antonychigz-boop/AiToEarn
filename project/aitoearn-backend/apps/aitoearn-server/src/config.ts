@@ -1,5 +1,5 @@
-import { aitoearnAiClientConfigSchema } from '@yikart/aitoearn-ai-client'
-import { aitoearnAuthConfigSchema } from '@yikart/aitoearn-auth'
+import { genybeeAiClientConfigSchema } from '@yikart/genybee-ai-client'
+import { genybeeAuthConfigSchema } from '@yikart/genybee-auth'
 import { aliSmsConfigSchema } from '@yikart/ali-sms'
 import { assetsConfigSchema } from '@yikart/assets'
 import { mongodbConfigSchema as channelDbConfigSchema } from '@yikart/channel-db'
@@ -163,14 +163,14 @@ export const channelConfigSchema = z.object({
 export const appConfigSchema = z.object({
   ...baseConfig.shape,
   environment: z.enum(['development', 'production']).default('development'),
-  auth: aitoearnAuthConfigSchema,
+  auth: genybeeAuthConfigSchema,
   redis: redisConfigSchema,
   mongodb: mongodbConfigSchema,
   redlock: redlockConfigSchema,
   aliSms: aliSmsConfigSchema,
   assets: assetsConfigSchema,
   mail: mailConfigSchema,
-  aiClient: aitoearnAiClientConfigSchema,
+  aiClient: genybeeAiClientConfigSchema,
   credits: creditsConfigSchema,
   newApi: newApiConfigSchema.optional(),
   channel: channelConfigSchema,

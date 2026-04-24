@@ -1,6 +1,6 @@
 import { Body, Controller, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Public } from '@yikart/aitoearn-auth'
+import { Public } from '@yikart/genybee-auth'
 import { ApiDoc, SkipResponseInterceptor } from '@yikart/common'
 import { PublishRecordService } from '../../../publish-record/publish-record.service'
 import { CallbackMsgData } from '../../libs/my-wx-plat/comment'

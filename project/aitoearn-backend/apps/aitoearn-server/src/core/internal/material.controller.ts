@@ -1,6 +1,6 @@
 import { Body, Controller, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc, AppException, ResponseCode } from '@yikart/common'
 import { MaterialType, MediaType } from '@yikart/mongodb'
 import { NewMaterial, NewMaterialGroup } from '../content/common'

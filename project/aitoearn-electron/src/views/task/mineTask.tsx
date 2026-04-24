@@ -528,7 +528,7 @@ export default function Page() {
               </li>
               <li>
                 <p>点击下方链接下载哎哟赚接单软件（已下载可忽略）</p>
-                <p className={styles.guideLink}>https://att.yikart.cn/aiToEarn</p>
+                <p className={styles.guideLink}>https://att.yikart.cn/genybee</p>
               </li>
               <li>
                 <p>

@@ -1,6 +1,6 @@
 import * as fs from 'node:fs'
 import { Inject, Injectable, Logger } from '@nestjs/common'
-import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/aitoearn-server-client'
+import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/genybee-server-client'
 import { AppException, getErrorMessage, ResponseCode, stringifyError } from '@yikart/common'
 import { RedisService } from '@yikart/redis'
 import axios, { AxiosResponse, isAxiosError } from 'axios'

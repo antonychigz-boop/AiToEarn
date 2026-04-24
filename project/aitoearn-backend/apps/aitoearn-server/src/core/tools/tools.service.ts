@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { AitoearnAiClientService } from '@yikart/aitoearn-ai-client'
+import { AitoearnAiClientService } from '@yikart/genybee-ai-client'
 import { AppException, FileUtil, ResponseCode, UserType } from '@yikart/common'
 import { AiLogStatus, QrCodeArtImageRepository } from '@yikart/mongodb'
 

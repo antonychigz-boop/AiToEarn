@@ -1,6 +1,6 @@
 import { WorkerHost } from '@nestjs/bullmq'
 import { Logger } from '@nestjs/common'
-import { QueueName, QueueProcessor, QueueService } from '@yikart/aitoearn-queue'
+import { QueueName, QueueProcessor, QueueService } from '@yikart/genybee-queue'
 import { EngagementSubTask, EngagementTask, EngagementTaskStatus, EngagementTaskType } from '@yikart/channel-db'
 import { Job } from 'bullmq'
 import { AIGenCommentDto, Comment, FetchPostCommentsRequest, KeysetPagination, OffsetPagination } from '../engagement.dto'

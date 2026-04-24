@@ -1,8 +1,8 @@
-# [Aitoearn：OPC（一人公司）的AI内容营销智能体](https://aitoearn.ai)
+# [Geny Bee：OPC（一人公司）的AI内容营销智能体](https://genybee.ai)
 
-<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FAiToEarn | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FGeny Bee | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-[![GitHub stars](https://img.shields.io/github/stars/yikart/AiToEarn?color=fa6470)](https://github.com/yikart/AiToEarn/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/yikart/Geny Bee?color=fa6470)](https://github.com/yikart/Geny Bee/stargazers)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Required Node.JS 20.18.x](https://img.shields.io/static/v1?label=node&message=20.18.x&logo=node.js&color=3f893e)](https://nodejs.org/about/releases)
 
@@ -10,12 +10,12 @@
 
 **Monetize · Publish · Engage · Create —— 一站式平台。**
 
-AiToEarn 通过 **AI 自动化**，帮助 OPC（一人公司）、创作者、品牌与企业在全球主流平台上构建、分发并变现内容。
+Geny Bee 通过 **AI 自动化**，帮助 OPC（一人公司）、创作者、品牌与企业在全球主流平台上构建、分发并变现内容。
 
 支持渠道：
 抖音、小红书（Rednote）、快手、哔哩哔哩、TikTok、YouTube、Facebook、Instagram、Threads、Twitter（X）、Pinterest、LinkedIn
 
-## 🚀 快速使用 AiToEarn（5 种方式）
+## 🚀 快速使用 Geny Bee（5 种方式）
 
 | 方式 | 适合谁 | 需要部署吗 |
 |------|--------|-----------|
@@ -29,21 +29,21 @@ AiToEarn 通过 **AI 自动化**，帮助 OPC（一人公司）、创作者、�
 
 ## 最新动态
 
-- **2026-04-20**: OpenClaw（龙虾）新增 AiToEarn 赚钱支持，可在龙虾中直接接收并执行内容变现任务。
-- **2026-03-26**: [2.1 version](https://www.aitoearn.ai/) — 内容交易市场上线；新增 OpenClaw（龙虾）支持，可在龙虾中直接使用 AiToEarn；新增 MCP 协议支持，可在 Claude、Cursor 等任何支持 MCP 的 Agent 或大模型中使用 AiToEarn。
-- **2026-02-07**: [1.8.0 version](https://www.aitoearn.ai/)，新增线下商户推广解决方案，支持餐厅、零售店、民宿、美容美发、健身房等多种线下业态，将线下推广活动转化为可执行的线上传播任务，通过内容发布与用户参与机制，帮助门店获取更多线上曝光和到店流量。
-- **2025-12-15**: "All In Agent" 的开始！我们加入了能够自动内容生成和发布以及一些帮助你操作 Aitoearn 的超级 AI 智能 Agent。[v1.4.3](https://github.com/yikart/AiToEarn/releases/tag/v1.4.3)
-- **2025-11-28**: 支持应用内自动更新。在创作界面新增大量 AI 功能，例如：缩写、扩写、图片生成、视频生成、标签生成等，并支持 Nano Banana Pro。[v1.4.0](https://github.com/yikart/AiToEarn/releases/tag/v1.4.0)
-- **2025-11-12**: 首个开源且可完全使用的版本。[v1.3.2](https://github.com/yikart/AiToEarn/releases/tag/v1.3.2)
-- **2025-09-16**: 首个出海版本，新增支持 Facebook、Instagram、Threads、Twitter、YouTube、TikTok、Pinterest。[v1.0.18](https://github.com/yikart/AiToEarn/releases/tag/v1.0.18)
-- **2025-02-26**: 首个开源版本，初步实现小红书、抖音、快手、视频号视频一键发布。[v0.1.1](https://github.com/yikart/AiToEarn/releases/tag/v0.1.1)
+- **2026-04-20**: OpenClaw（龙虾）新增 Geny Bee 赚钱支持，可在龙虾中直接接收并执行内容变现任务。
+- **2026-03-26**: [2.1 version](https://www.genybee.ai/) — 内容交易市场上线；新增 OpenClaw（龙虾）支持，可在龙虾中直接使用 Geny Bee；新增 MCP 协议支持，可在 Claude、Cursor 等任何支持 MCP 的 Agent 或大模型中使用 Geny Bee。
+- **2026-02-07**: [1.8.0 version](https://www.genybee.ai/)，新增线下商户推广解决方案，支持餐厅、零售店、民宿、美容美发、健身房等多种线下业态，将线下推广活动转化为可执行的线上传播任务，通过内容发布与用户参与机制，帮助门店获取更多线上曝光和到店流量。
+- **2025-12-15**: "All In Agent" 的开始！我们加入了能够自动内容生成和发布以及一些帮助你操作 Geny Bee 的超级 AI 智能 Agent。[v1.4.3](https://github.com/yikart/Geny Bee/releases/tag/v1.4.3)
+- **2025-11-28**: 支持应用内自动更新。在创作界面新增大量 AI 功能，例如：缩写、扩写、图片生成、视频生成、标签生成等，并支持 Nano Banana Pro。[v1.4.0](https://github.com/yikart/Geny Bee/releases/tag/v1.4.0)
+- **2025-11-12**: 首个开源且可完全使用的版本。[v1.3.2](https://github.com/yikart/Geny Bee/releases/tag/v1.3.2)
+- **2025-09-16**: 首个出海版本，新增支持 Facebook、Instagram、Threads、Twitter、YouTube、TikTok、Pinterest。[v1.0.18](https://github.com/yikart/Geny Bee/releases/tag/v1.0.18)
+- **2025-02-26**: 首个开源版本，初步实现小红书、抖音、快手、视频号视频一键发布。[v0.1.1](https://github.com/yikart/Geny Bee/releases/tag/v0.1.1)
 
 <details>
   <summary><h2 style="display:inline;margin:0">目录</h2></summary>
 
   <br/>
 
-  1. [快速使用 AiToEarn（5 种方式）](#-快速使用-aitoearn5-种方式)
+  1. [快速使用 Geny Bee（5 种方式）](#-快速使用-genybee5-种方式)
   2. [最新动态](#最新动态)
   3. [核心功能](#核心功能)
   4. [如何获取 API Key](#get-api-key)
@@ -54,7 +54,7 @@ AiToEarn 通过 **AI 自动化**，帮助 OPC（一人公司）、创作者、�
 
 ## 核心功能
 
-AiToEarn 围绕内容创作者的完整变现链路，提供四大 Agent 能力：
+Geny Bee 围绕内容创作者的完整变现链路，提供四大 Agent 能力：
 
 > **Monetize · Publish · Engage · Create**
 
@@ -62,7 +62,7 @@ AiToEarn 围绕内容创作者的完整变现链路，提供四大 Agent 能力�
 
 ### 💰 Monetize —— 内容赚钱
 
-AiToEarn 最核心的目标：**帮助每一位创作者赚钱**。
+Geny Bee 最核心的目标：**帮助每一位创作者赚钱**。
 
 创作者可以在平台出售内容以完成商家的推广任务。所有结算以结果为导向，我们提供三种结算模式：
 
@@ -95,7 +95,7 @@ AiToEarn 最核心的目标：**帮助每一位创作者赚钱**。
 
 ### 💬 Engage —— 内容互动 Agent
 
-通过 AiToEarn 浏览器插件，在上述所有平台上实现自动化互动运营。
+通过 Geny Bee 浏览器插件，在上述所有平台上实现自动化互动运营。
 
 - **自动化操作**：自动点赞、收藏、关注，批量高效运营
 - **AI 智能回复**：调用大模型为每条评论生成针对性回复，精准互动
@@ -132,8 +132,8 @@ AiToEarn 最核心的目标：**帮助每一位创作者赚钱**。
 
 最简单的方式，打开浏览器即可使用，无需任何配置：
 
-- 🇨🇳 中国用户访问：**[aitoearn.cn](https://aitoearn.cn/)**
-- 🌍 国际用户访问：**[aitoearn.ai](https://aitoearn.ai/)**
+- 🇨🇳 中国用户访问：**[genybee.cn](https://genybee.cn/)**
+- 🌍 国际用户访问：**[genybee.ai](https://genybee.ai/)**
 
 ---
 
@@ -143,7 +143,7 @@ AiToEarn 最核心的目标：**帮助每一位创作者赚钱**。
 
 **3 步获取**：
 
-1. 打开 [aitoearn.cn](https://aitoearn.cn/)（中国用户）或 [aitoearn.ai](https://aitoearn.ai/)（国际用户），注册并登录
+1. 打开 [genybee.cn](https://genybee.cn/)（中国用户）或 [genybee.ai](https://genybee.ai/)（国际用户），注册并登录
 2. 点击左侧菜单 **设置**
 3. 在 **API Key** 中点击创建，复制生成的 Key
 
@@ -160,14 +160,14 @@ AiToEarn 最核心的目标：**帮助每一位创作者赚钱**。
 **安装插件**
 
 ```bash
-npx -y @aitoearn/openclaw-plugin-cli
+npx -y @genybee/openclaw-plugin-cli
 ```
 
 首次运行时请按照提示选择并输入 API Key，完成安装和配置引导。
 
-安装完成后，你就可以在 OpenClaw 中直接接收并执行 AiToEarn 的赚钱任务：
+安装完成后，你就可以在 OpenClaw 中直接接收并执行 Geny Bee 的赚钱任务：
 
-<img src="presentation/openclaw-earn-demo.png" alt="在 OpenClaw 中执行 AiToEarn 赚钱任务" width="360">
+<img src="presentation/openclaw-earn-demo.png" alt="在 OpenClaw 中执行 Geny Bee 赚钱任务" width="360">
 
 ---
 
@@ -175,7 +175,7 @@ npx -y @aitoearn/openclaw-plugin-cli
 
 > 前置条件：已 [获取 API Key](#get-api-key)
 
-AiToEarn 支持所有兼容 MCP 协议的 AI 助手。以下是常见工具的配置方式：
+Geny Bee 支持所有兼容 MCP 协议的 AI 助手。以下是常见工具的配置方式：
 
 <details open>
 <summary><b>Claude Desktop</b></summary>
@@ -185,9 +185,9 @@ AiToEarn 支持所有兼容 MCP 协议的 AI 助手。以下是常见工具的�
 ```json
 {
   "mcpServers": {
-    "aitoearn": {
+    "genybee": {
       "type": "http",
-      "url": "https://aitoearn.ai/api/unified/mcp",
+      "url": "https://genybee.ai/api/unified/mcp",
       "headers": {
         "x-api-key": "你的API-Key"
       }
@@ -204,7 +204,7 @@ AiToEarn 支持所有兼容 MCP 协议的 AI 助手。以下是常见工具的�
 在 Cursor 的 MCP 设置中添加：
 
 ```
-MCP 地址：https://aitoearn.ai/api/unified/mcp
+MCP 地址：https://genybee.ai/api/unified/mcp
 认证 Header：x-api-key: 你的API-Key
 ```
 
@@ -217,14 +217,14 @@ MCP 地址：https://aitoearn.ai/api/unified/mcp
 
 | 配置项 | 值 |
 |--------|------|
-| **MCP 地址** | `https://aitoearn.ai/api/unified/mcp` |
+| **MCP 地址** | `https://genybee.ai/api/unified/mcp` |
 | **认证 Header** | `x-api-key: 你的API-Key` |
 
-也支持 SSE 长连接方式：`https://aitoearn.ai/api/unified/sse`
+也支持 SSE 长连接方式：`https://genybee.ai/api/unified/sse`
 
 </details>
 
-> 💡 如果你是自部署用户，将 `aitoearn.ai` 替换为你自己的地址（如 `localhost:8080`）。
+> 💡 如果你是自部署用户，将 `genybee.ai` 替换为你自己的地址（如 `localhost:8080`）。
 
 ---
 
@@ -232,11 +232,11 @@ MCP 地址：https://aitoearn.ai/api/unified/mcp
 
 > 前置条件：已安装 [Docker](https://docs.docker.com/get-docker/)
 
-适合想把 AiToEarn 部署在自己服务器上的团队。3 条命令搞定，无需手动安装数据库：
+适合想把 Geny Bee 部署在自己服务器上的团队。3 条命令搞定，无需手动安装数据库：
 
 ```bash
-git clone https://github.com/yikart/AiToEarn.git
-cd AiToEarn
+git clone https://github.com/yikart/Geny Bee.git
+cd Geny Bee
 docker compose up -d
 ```
 
@@ -244,17 +244,17 @@ docker compose up -d
 
 #### 配置 Relay（强烈推荐）
 
-> **为什么要配 Relay？** 发布内容需要登录社交媒体账号（抖音、小红书、TikTok 等），而这些平台的 OAuth 登录需要开发者凭据。配置 Relay 后，你可以直接借用官方 aitoearn.ai 的凭据完成授权，**不需要自己去各平台申请开发者账号**。
+> **为什么要配 Relay？** 发布内容需要登录社交媒体账号（抖音、小红书、TikTok 等），而这些平台的 OAuth 登录需要开发者凭据。配置 Relay 后，你可以直接借用官方 genybee.ai 的凭据完成授权，**不需要自己去各平台申请开发者账号**。
 
-在 `docker-compose.yml` 的 `aitoearn-server` 服务中添加（API Key 获取方式见 [上方说明](#get-api-key)）：
+在 `docker-compose.yml` 的 `genybee-server` 服务中添加（API Key 获取方式见 [上方说明](#get-api-key)）：
 
 ```yaml
-RELAY_SERVER_URL: https://aitoearn.ai/api
+RELAY_SERVER_URL: https://genybee.ai/api
 RELAY_API_KEY: 你的API-Key
 RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 ```
 
-然后重启：`docker compose restart aitoearn-server`
+然后重启：`docker compose restart genybee-server`
 
 > 📖 完整部署指南（生产环境配置、AI 服务、OAuth、存储等）请参阅 [DOCKER_DEPLOYMENT_CN.md](DOCKER_DEPLOYMENT_CN.md)。
 
@@ -271,17 +271,17 @@ RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 #### 1. 启动后端服务
 
 ```bash
-cd project/aitoearn-backend
+cd project/genybee-backend
 pnpm install
 # 复制配置文件用于本地开发
-cp apps/aitoearn-ai/config/config.js apps/aitoearn-ai/config/local.config.js
-cp apps/aitoearn-server/config/config.js apps/aitoearn-server/config/local.config.js
-pnpm nx serve aitoearn-ai
+cp apps/genybee-ai/config/config.js apps/genybee-ai/config/local.config.js
+cp apps/genybee-server/config/config.js apps/genybee-server/config/local.config.js
+pnpm nx serve genybee-ai
 # 在另一个终端
-pnpm nx serve aitoearn-server
+pnpm nx serve genybee-server
 ```
 
-#### 2. 启动前端 `aitoearn-web`
+#### 2. 启动前端 `genybee-web`
 
 ```bash
 pnpm install
@@ -295,10 +295,10 @@ pnpm run dev
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yikart/AttAiToEarn.git
+git clone https://github.com/yikart/AttGeny Bee.git
 
 # 进入目录
-cd AttAiToEarn
+cd AttGeny Bee
 
 # 安装依赖
 npm install
@@ -310,7 +310,7 @@ npm run rebuild
 npm run dev
 ```
 
-Electron 项目为 AiToEarn 提供桌面客户端。
+Electron 项目为 Geny Bee 提供桌面客户端。
 
 </details>
 
@@ -320,7 +320,7 @@ Electron 项目为 AiToEarn 提供桌面客户端。
 
 ## 联系
 
-如果你在使用过程中遇到困难、使用问题或异常情况，优先通过 [GitHub Issues](https://github.com/yikart/AiToEarn/issues) 提交反馈，方便我们统一跟进和处理。
+如果你在使用过程中遇到困难、使用问题或异常情况，优先通过 [GitHub Issues](https://github.com/yikart/Geny Bee/issues) 提交反馈，方便我们统一跟进和处理。
 
 - Telegram: [https://t.me/harryyyy2025](https://t.me/harryyyy2025)
 - 微信：扫码添加

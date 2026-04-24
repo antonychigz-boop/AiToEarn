@@ -232,7 +232,7 @@ export function ProfileTab({ onClose }: ProfileTabProps) {
       {/* Docs & GitHub Stars */}
       <div className="flex flex-wrap items-center gap-3">
         <Button asChild variant="outline" size="sm">
-          <a href="https://docs.aitoearn.ai/" target="_blank" rel="noopener noreferrer">
+          <a href="https://docs.genybee.ai/" target="_blank" rel="noopener noreferrer">
             {tCommon('docs')}
           </a>
         </Button>

@@ -1,7 +1,7 @@
-# aitoearn-ai-client
+# genybee-ai-client
 
 This library was generated with [Nx](https://nx.dev).
 
 ## Building
 
-Run `nx build aitoearn-ai-client` to build the library.
+Run `nx build genybee-ai-client` to build the library.

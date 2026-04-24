@@ -14,8 +14,8 @@ import {
 } from '@anthropic-ai/claude-agent-sdk'
 import { ContentBlockParam } from '@anthropic-ai/sdk/resources'
 import { Injectable, Logger } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
-import { AitoearnServerClientService } from '@yikart/aitoearn-server-client'
+import { QueueService } from '@yikart/genybee-queue'
+import { AitoearnServerClientService } from '@yikart/genybee-server-client'
 import { StorageProvider } from '@yikart/assets'
 import {
   AppException,

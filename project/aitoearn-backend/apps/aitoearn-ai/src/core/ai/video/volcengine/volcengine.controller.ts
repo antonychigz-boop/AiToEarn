@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Param, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, UserType } from '@yikart/common'
 import { VolcengineGenerationRequestDto } from './volcengine.dto'
 import { VolcengineVideoService } from './volcengine.service'

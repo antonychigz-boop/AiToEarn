@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { QueueService } from '@yikart/genybee-queue'
 import { AccountGroup, AccountGroupRepository, AccountRepository } from '@yikart/mongodb'
 import { FingerprintService } from '../fingerprint/fingerprint.service'
 

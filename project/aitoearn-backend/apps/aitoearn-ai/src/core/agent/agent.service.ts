@@ -6,7 +6,7 @@ import {
 } from '@anthropic-ai/claude-agent-sdk'
 import { ContentBlockParam } from '@anthropic-ai/sdk/resources'
 import { Injectable, Logger, OnModuleDestroy, OnModuleInit } from '@nestjs/common'
-import { AitoearnServerClientService } from '@yikart/aitoearn-server-client'
+import { AitoearnServerClientService } from '@yikart/genybee-server-client'
 import {
   AppException,
   getCodeMessage,

@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from 'node:crypto'
 import { Injectable, Logger } from '@nestjs/common'
-import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/aitoearn-server-client'
+import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/genybee-server-client'
 import { AppException, getErrorMessage, ResponseCode } from '@yikart/common'
 import { RedisService } from '@yikart/redis'
 import { isAxiosError } from 'axios'

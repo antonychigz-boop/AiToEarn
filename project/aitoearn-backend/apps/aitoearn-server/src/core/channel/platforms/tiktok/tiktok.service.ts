@@ -1,6 +1,6 @@
 import { randomBytes } from 'node:crypto'
 import { Injectable, Logger } from '@nestjs/common'
-import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/aitoearn-server-client'
+import { AccountStatus, AccountType, NewAccount, PublishType } from '@yikart/genybee-server-client'
 import { AppException, ResponseCode } from '@yikart/common'
 import { RedisService } from '@yikart/redis'
 import { getCurrentTimestamp } from '../../../../common/utils/time.util'

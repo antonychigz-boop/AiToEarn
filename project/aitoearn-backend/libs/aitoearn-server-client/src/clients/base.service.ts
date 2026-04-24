@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common'
 import { AppException, COMMON_PROPAGATION_HEADERS, CommonResponse, propagationContext } from '@yikart/common'
 import axios, { AxiosInstance, AxiosRequestConfig, AxiosResponse } from 'axios'
-import { AitoearnServerClientConfig } from '../aitoearn-server-client.config'
+import { AitoearnServerClientConfig } from '../genybee-server-client.config'
 
 @Injectable()
 export class BaseService {

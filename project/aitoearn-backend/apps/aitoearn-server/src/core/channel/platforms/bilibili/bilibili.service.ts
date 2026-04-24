@@ -4,7 +4,7 @@ import {
   AccountType,
   NewAccount,
   PublishType,
-} from '@yikart/aitoearn-server-client'
+} from '@yikart/genybee-server-client'
 import { AppException, ResponseCode } from '@yikart/common'
 import { RedisService } from '@yikart/redis'
 import { v4 as uuidv4 } from 'uuid'

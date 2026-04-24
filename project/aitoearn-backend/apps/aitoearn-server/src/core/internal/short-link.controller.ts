@@ -1,6 +1,6 @@
 import { Body, Controller, Logger, Post } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Internal } from '@yikart/aitoearn-auth'
+import { Internal } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { CreateShortLinkDto } from '../short-link/short-link.dto'
 import { ShortLinkService } from '../short-link/short-link.service'

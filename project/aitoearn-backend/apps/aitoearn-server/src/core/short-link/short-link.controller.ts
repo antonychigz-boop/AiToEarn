@@ -1,6 +1,6 @@
 import { Controller, Get, Logger, Param, Res } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { Public } from '@yikart/aitoearn-auth'
+import { Public } from '@yikart/genybee-auth'
 import { ApiDoc } from '@yikart/common'
 import { Response } from 'express'
 import { ShortLinkService } from './short-link.service'

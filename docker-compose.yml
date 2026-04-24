@@ -1,7 +1,7 @@
 services:
   mongodb:
     image: mongo:latest
-    container_name: aitoearn-mongodb
+    container_name: genybee-mongodb
     restart: unless-stopped
     entrypoint: ["bash", "-c", "openssl rand -base64 756 > /data/mongodb-keyfile && chmod 400 /data/mongodb-keyfile && chown mongodb:mongodb /data/mongodb-keyfile && exec docker-entrypoint.sh mongod --replSet rs0 --keyFile /data/mongodb-keyfile"]
     environment:
@@ -13,7 +13,7 @@ services:
       - mongodb-data:/data/db
       - mongodb-config:/data/configdb
     networks:
-      - aitoearn-network
+      - genybee-network
     healthcheck:
       test: mongosh --quiet --eval "try { rs.status().ok } catch(e) { 0 }"
       interval: 10s
@@ -23,18 +23,18 @@ services:
 
   mongodb-rs-init:
     image: mongo:latest
-    container_name: aitoearn-mongodb-rs-init
+    container_name: genybee-mongodb-rs-init
     depends_on:
       mongodb:
         condition: service_started
     entrypoint: ["/bin/sh", "-c", "sleep 5 && mongosh mongodb://admin:password@mongodb:27017/?authSource=admin --eval \"try { rs.initiate({_id:'rs0', members:[{_id:0, host:'mongodb:27017'}]}) } catch(e) { if (e.codeName!=='AlreadyInitialized') throw e }\""]
     restart: "no"
     networks:
-      - aitoearn-network
+      - genybee-network
 
   redis:
     image: redis:latest
-    container_name: aitoearn-redis
+    container_name: genybee-redis
     restart: unless-stopped
     command: redis-server --requirepass password
     ports:
@@ -42,7 +42,7 @@ services:
     volumes:
       - redis-data:/data
     networks:
-      - aitoearn-network
+      - genybee-network
     healthcheck:
       test: ["CMD", "redis-cli", "--raw", "incr", "ping"]
       interval: 10s
@@ -52,7 +52,7 @@ services:
 
   rustfs:
     image: rustfs/rustfs:latest
-    container_name: aitoearn-rustfs
+    container_name: genybee-rustfs
     hostname: rustfs.local
     restart: unless-stopped
     environment:
@@ -63,7 +63,7 @@ services:
     volumes:
       - rustfs-data:/data
     networks:
-      aitoearn-network:
+      genybee-network:
         aliases:
           - rustfs.local
     healthcheck:
@@ -73,9 +73,9 @@ services:
       retries: 5
       start_period: 30s
 
-  aitoearn-init:
+  genybee-init:
     image: node:lts-alpine
-    container_name: aitoearn-init
+    container_name: genybee-init
     depends_on:
       mongodb:
         condition: service_healthy
@@ -87,32 +87,32 @@ services:
     environment:
       MONGO_URI: mongodb://admin:password@mongodb:27017
       JWT_SECRET: change-this-jwt-secret
-      DB_NAME: aitoearn
+      DB_NAME: genybee
       AUTO_LOGIN_TOKEN_PATH: /data/init/token.txt
     entrypoint: /bin/sh -c "npm install --omit=dev 2>/dev/null && node init.mjs"
     networks:
-      - aitoearn-network
+      - genybee-network
 
   rustfs-init:
     image: minio/mc:latest
-    container_name: aitoearn-rustfs-init
+    container_name: genybee-rustfs-init
     depends_on:
       rustfs:
         condition: service_healthy
     networks:
-      - aitoearn-network
+      - genybee-network
     entrypoint: >
       /bin/sh -c "
       mc alias set rustfs http://rustfs.local:9000 rustfsadmin rustfsadmin;
-      mc mb rustfs/aitoearn --ignore-existing;
-      mc anonymous set download rustfs/aitoearn;
+      mc mb rustfs/genybee --ignore-existing;
+      mc anonymous set download rustfs/genybee;
       exit 0;
       "
 
-  aitoearn-ai:
-    image: aitoearn/aitoearn-ai:latest
+  genybee-ai:
+    image: genybee/genybee-ai:latest
     pull_policy: always
-    container_name: aitoearn-ai
+    container_name: genybee-ai
     restart: unless-stopped
     depends_on:
       mongodb:
@@ -120,13 +120,13 @@ services:
       redis:
         condition: service_healthy
     volumes:
-      - ./project/aitoearn-backend/apps/aitoearn-ai/config/config.js:/app/config.js:ro
+      - ./project/genybee-backend/apps/genybee-ai/config/config.js:/app/config.js:ro
     networks:
-      - aitoearn-network
+      - genybee-network
     environment:
       NODE_ENV: production
       APP_ENV: production
-      APP_NAME: aitoearn-ai
+      APP_NAME: genybee-ai
 
       MONGODB_HOST: mongodb
       MONGODB_PORT: 27017
@@ -140,9 +140,9 @@ services:
       JWT_SECRET: change-this-jwt-secret
       INTERNAL_TOKEN: change-this-secret-token
 
-      SERVER_URL: http://aitoearn-server:3002
+      SERVER_URL: http://genybee-server:3002
 
-      ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"aitoearn","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
+      ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"genybee","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
 
       # AI Services
       OPENAI_API_KEY: sk-placeholder
@@ -165,26 +165,26 @@ services:
       retries: 3
       start_period: 60s
 
-  aitoearn-server:
-    image: aitoearn/aitoearn-server:latest
+  genybee-server:
+    image: genybee/genybee-server:latest
     pull_policy: always
-    container_name: aitoearn-server
+    container_name: genybee-server
     restart: unless-stopped
     depends_on:
       mongodb:
         condition: service_healthy
       redis:
         condition: service_healthy
-      aitoearn-ai:
+      genybee-ai:
         condition: service_healthy
     volumes:
-      - ./project/aitoearn-backend/apps/aitoearn-server/config/config.js:/app/config.js:ro
+      - ./project/genybee-backend/apps/genybee-server/config/config.js:/app/config.js:ro
     networks:
-      - aitoearn-network
+      - genybee-network
     environment:
       NODE_ENV: production
       APP_ENV: production
-      APP_NAME: aitoearn-server
+      APP_NAME: genybee-server
       APP_DOMAIN: localhost
 
       MONGODB_HOST: mongodb
@@ -196,12 +196,12 @@ services:
       REDIS_PORT: 6379
       REDIS_PASSWORD: password
 
-      AI_URL: http://aitoearn-ai:3010
+      AI_URL: http://genybee-ai:3010
 
       JWT_SECRET: change-this-jwt-secret
       INTERNAL_TOKEN: change-this-secret-token
 
-      ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"aitoearn","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
+      ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"genybee","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
 
       MAIL_USER: ""
       MAIL_PASS: ""
@@ -243,7 +243,7 @@ services:
       ALI_SMS_TEMPLATE_CODE: ""
 
       # Relay (optional)
-      RELAY_SERVER_URL: https://aitoearn.ai/api
+      RELAY_SERVER_URL: https://genybee.ai/api
       RELAY_API_KEY: ""
       RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
     healthcheck:
@@ -253,18 +253,18 @@ services:
       retries: 3
       start_period: 60s
 
-  aitoearn-web:
-    image: aitoearn/aitoearn-web:latest
+  genybee-web:
+    image: genybee/genybee-web:latest
     pull_policy: always
-    container_name: aitoearn-web
+    container_name: genybee-web
     restart: unless-stopped
     depends_on:
-      aitoearn-server:
+      genybee-server:
         condition: service_healthy
     volumes:
       - init-data:/data/init:ro
     networks:
-      - aitoearn-network
+      - genybee-network
     command: ["/bin/sh", "-c", "AUTO_LOGIN_TOKEN=$$(cat /data/init/token.txt 2>/dev/null || echo '') exec node server.js"]
     environment:
       NODE_ENV: production
@@ -272,14 +272,14 @@ services:
 
   nginx:
     image: nginx:alpine
-    container_name: aitoearn-nginx
+    container_name: genybee-nginx
     restart: unless-stopped
     depends_on:
-      aitoearn-web:
+      genybee-web:
         condition: service_started
-      aitoearn-server:
+      genybee-server:
         condition: service_healthy
-      aitoearn-ai:
+      genybee-ai:
         condition: service_healthy
     ports:
       - "8080:80"
@@ -287,7 +287,7 @@ services:
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
     networks:
-      - aitoearn-network
+      - genybee-network
     healthcheck:
       test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1/_nhealth"]
       interval: 10s
@@ -296,9 +296,9 @@ services:
       start_period: 10s
 
 networks:
-  aitoearn-network:
+  genybee-network:
     driver: bridge
-    name: aitoearn-network
+    name: genybee-network
 
 volumes:
   mongodb-data:

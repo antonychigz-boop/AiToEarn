@@ -1,7 +1,7 @@
 {
-  "name": "aitoearn-ai-client",
+  "name": "genybee-ai-client",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "libs/aitoearn-ai-client/src",
+  "sourceRoot": "libs/genybee-ai-client/src",
   "projectType": "library",
   "release": {
     "version": {
@@ -16,11 +16,11 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/libs/aitoearn-ai-client",
-        "tsConfig": "libs/aitoearn-ai-client/tsconfig.lib.json",
-        "packageJson": "libs/aitoearn-ai-client/package.json",
-        "main": "libs/aitoearn-ai-client/src/index.ts",
-        "assets": ["libs/aitoearn-ai-client/*.md"]
+        "outputPath": "dist/libs/genybee-ai-client",
+        "tsConfig": "libs/genybee-ai-client/tsconfig.lib.json",
+        "packageJson": "libs/genybee-ai-client/package.json",
+        "main": "libs/genybee-ai-client/src/index.ts",
+        "assets": ["libs/genybee-ai-client/*.md"]
       }
     },
     "nx-release-publish": {

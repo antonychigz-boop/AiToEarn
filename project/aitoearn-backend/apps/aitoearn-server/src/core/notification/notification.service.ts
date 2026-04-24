@@ -1,6 +1,6 @@
 import type { Locale } from '@yikart/common'
 import { Injectable, Logger } from '@nestjs/common'
-import { NotificationData, QueueService } from '@yikart/aitoearn-queue'
+import { NotificationData, QueueService } from '@yikart/genybee-queue'
 import {
   AppException,
 

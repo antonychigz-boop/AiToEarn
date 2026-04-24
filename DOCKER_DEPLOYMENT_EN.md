@@ -1,6 +1,6 @@
-# AiToEarn Docker Deployment Guide
+# Geny Bee Docker Deployment Guide
 
-This guide helps you quickly deploy the complete AiToEarn application using Docker Compose.
+This guide helps you quickly deploy the complete Geny Bee application using Docker Compose.
 
 ## Architecture
 
@@ -28,9 +28,9 @@ This guide helps you quickly deploy the complete AiToEarn application using Dock
 | Service | Description | Port |
 |---------|-------------|------|
 | **Nginx** | Reverse proxy, unified entry | 8080 (public) |
-| **aitoearn-web** | Next.js frontend | 3000 (internal) |
-| **aitoearn-server** | NestJS main backend API | 3002 (internal) |
-| **aitoearn-ai** | NestJS AI service | 3010 (internal) |
+| **genybee-web** | Next.js frontend | 3000 (internal) |
+| **genybee-server** | NestJS main backend API | 3002 (internal) |
+| **genybee-ai** | NestJS AI service | 3010 (internal) |
 | **MongoDB** | Database | 27017 |
 | **Redis** | Cache / Queue | 6379 |
 | **RustFS** | S3-compatible object storage | 9000 (API) / 9001 (Console) |
@@ -53,13 +53,13 @@ docker compose version
 
 ## 🚀 Get Running in 3 Minutes
 
-Just 3 steps to run the complete AiToEarn on your machine.
+Just 3 steps to run the complete Geny Bee on your machine.
 
 ### Step 1: Clone and Start
 
 ```bash
-git clone https://github.com/yikart/AiToEarn.git
-cd AiToEarn
+git clone https://github.com/yikart/Geny Bee.git
+cd Geny Bee
 docker compose up -d
 ```
 
@@ -75,18 +75,18 @@ Visit: **[http://localhost:8080](http://localhost:8080)**
 
 > **Why configure Relay?**
 >
-> AiToEarn needs to log into your social media accounts (TikTok, Instagram, YouTube, etc.) to publish content. These platforms require OAuth developer credentials for authorization.
+> Geny Bee needs to log into your social media accounts (TikTok, Instagram, YouTube, etc.) to publish content. These platforms require OAuth developer credentials for authorization.
 >
 > - **Without Relay**: You'd need to register as a developer on each platform and obtain client_id/secret — extremely tedious.
-> - **With Relay**: Use the official aitoearn.ai credentials to authorize all platforms with **just one API Key**.
+> - **With Relay**: Use the official genybee.ai credentials to authorize all platforms with **just one API Key**.
 
 **How to configure**:
 
-1. Sign up at [aitoearn.ai](https://aitoearn.ai) (international) or [aitoearn.cn](https://aitoearn.cn) (China), go to **Settings → API Key**, and create an API Key
-2. Edit `docker-compose.yml`, add to the `aitoearn-server` service `environment`:
+1. Sign up at [genybee.ai](https://genybee.ai) (international) or [genybee.cn](https://genybee.cn) (China), go to **Settings → API Key**, and create an API Key
+2. Edit `docker-compose.yml`, add to the `genybee-server` service `environment`:
 
 ```yaml
-RELAY_SERVER_URL: https://aitoearn.ai/api
+RELAY_SERVER_URL: https://genybee.ai/api
 RELAY_API_KEY: your-api-key
 RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 ```
@@ -94,7 +94,7 @@ RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 3. Restart the service:
 
 ```bash
-docker compose restart aitoearn-server
+docker compose restart genybee-server
 ```
 
 **You're all set!** 🎉
@@ -111,14 +111,14 @@ Default AI keys are placeholders (`sk-placeholder`). The app starts fine, but AI
 
 **Recommended: use [new-api](https://github.com/Calcium-Ion/new-api) or [one-api](https://github.com/songquanpeng/one-api)** to manage all AI models (OpenAI, Claude, Gemini, etc.) through a single endpoint.
 
-Configure in `docker-compose.yml` (both `aitoearn-ai` and `aitoearn-server` services):
+Configure in `docker-compose.yml` (both `genybee-ai` and `genybee-server` services):
 
 ```yaml
 OPENAI_BASE_URL: https://your-new-api-host/v1
 OPENAI_API_KEY: sk-your-new-api-key
 ```
 
-After configuring environment variables, verify that the model configuration in `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` matches your API service (see [AI Services & Model Configuration](#ai-services--model-configuration) below), then restart:
+After configuring environment variables, verify that the model configuration in `project/genybee-backend/apps/genybee-ai/config/config.js` matches your API service (see [AI Services & Model Configuration](#ai-services--model-configuration) below), then restart:
 
 ```bash
 docker compose up -d
@@ -137,27 +137,27 @@ MONGO_INITDB_ROOT_PASSWORD: your-secure-password
 # 2. redis service
 command: redis-server --requirepass your-secure-password
 
-# 3. aitoearn-ai service
+# 3. genybee-ai service
 MONGODB_PASSWORD: your-secure-password        # must match MongoDB
 REDIS_PASSWORD: your-secure-password          # must match Redis
 JWT_SECRET: your-random-jwt-secret
 INTERNAL_TOKEN: your-random-internal-token
 
-# 4. aitoearn-server service (must match aitoearn-ai)
+# 4. genybee-server service (must match genybee-ai)
 MONGODB_PASSWORD: your-secure-password
 REDIS_PASSWORD: your-secure-password
-JWT_SECRET: your-random-jwt-secret            # must match aitoearn-ai
-INTERNAL_TOKEN: your-random-internal-token    # must match aitoearn-ai
+JWT_SECRET: your-random-jwt-secret            # must match genybee-ai
+INTERNAL_TOKEN: your-random-internal-token    # must match genybee-ai
 APP_DOMAIN: your-domain.com                   # your public domain
 ```
 
-> ⚠️ MongoDB password appears in `mongodb`, `aitoearn-ai`, and `aitoearn-server` — update all three when changing.
+> ⚠️ MongoDB password appears in `mongodb`, `genybee-ai`, and `genybee-server` — update all three when changing.
 
 ### Third-Party OAuth (Optional)
 
 > If you've configured Relay, you can **skip this**. Only needed if you want to use your own OAuth credentials instead of Relay.
 
-Configure in the `aitoearn-server` service of `docker-compose.yml`:
+Configure in the `genybee-server` service of `docker-compose.yml`:
 
 | Platform | Variables | Developer Console |
 |----------|-----------|------------------|
@@ -194,12 +194,12 @@ Update all three locations:
 
 1. `docker-compose.yml` — `rustfs` service: `RUSTFS_ACCESS_KEY` and `RUSTFS_SECRET_KEY`
 2. `docker-compose.yml` — `rustfs-init` service: credentials in `mc alias set` command
-3. `docker-compose.yml` — `ASSETS_CONFIG` in both `aitoearn-ai` and `aitoearn-server`
+3. `docker-compose.yml` — `ASSETS_CONFIG` in both `genybee-ai` and `genybee-server`
 
 `ASSETS_CONFIG` format (JSON), needed in both services:
 
 ```yaml
-ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"aitoearn","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
+ASSETS_CONFIG: '{"provider":"s3","region":"us-east-1","bucketName":"genybee","endpoint":"http://rustfs.local:9000","publicEndpoint":"http://127.0.0.1:9000","cdnEndpoint":"http://127.0.0.1:8080/oss","accessKeyId":"rustfsadmin","secretAccessKey":"rustfsadmin","forcePathStyle":true}'
 ```
 
 AWS S3 example:
@@ -214,8 +214,8 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 | Variable | Service | Description | How to get |
 |----------|---------|-------------|-----------|
-| `MAIL_USER` / `MAIL_PASS` | aitoearn-server | SMTP email service | Your SMTP provider |
-| `ALI_SMS_*` (4 vars) | aitoearn-server | Aliyun SMS | https://dysms.console.aliyun.com |
+| `MAIL_USER` / `MAIL_PASS` | genybee-server | SMTP email service | Your SMTP provider |
+| `ALI_SMS_*` (4 vars) | genybee-server | Aliyun SMS | https://dysms.console.aliyun.com |
 
 ---
 
@@ -223,7 +223,7 @@ ASSETS_CONFIG: '{"provider":"s3","region":"ap-southeast-1","bucketName":"your-bu
 
 ### Auto-Login
 
-Enabled by default. On first startup, `aitoearn-init` generates an admin token saved to a shared volume. `aitoearn-web` reads it automatically.
+Enabled by default. On first startup, `genybee-init` generates an admin token saved to a shared volume. `genybee-web` reads it automatically.
 
 ### Image Pull Policy
 
@@ -235,8 +235,8 @@ These variables handle inter-service communication via Docker networking. Usuall
 
 | Variable | Service | Default |
 |----------|---------|---------|
-| `SERVER_URL` | aitoearn-ai | `http://aitoearn-server:3002` |
-| `AI_URL` | aitoearn-server | `http://aitoearn-ai:3010` |
+| `SERVER_URL` | genybee-ai | `http://genybee-server:3002` |
+| `AI_URL` | genybee-server | `http://genybee-ai:3010` |
 
 ### Config Files
 
@@ -244,8 +244,8 @@ Mounted as read-only volumes. Restart the service after changes:
 
 | File | Mounted to | Description |
 |------|------------|-------------|
-| `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` | aitoearn-ai:/app/config.js | AI service config |
-| `project/aitoearn-backend/apps/aitoearn-server/config/config.js` | aitoearn-server:/app/config.js | Backend config |
+| `project/genybee-backend/apps/genybee-ai/config/config.js` | genybee-ai:/app/config.js | AI service config |
+| `project/genybee-backend/apps/genybee-server/config/config.js` | genybee-server:/app/config.js | Backend config |
 
 ---
 
@@ -258,26 +258,26 @@ All variables are in the `environment` section of each service in `docker-compos
 | Variable | Service(s) | Description | Default |
 |----------|------------|-------------|---------|
 | `MONGO_INITDB_ROOT_PASSWORD` | mongodb | MongoDB root password | `password` |
-| `MONGODB_PASSWORD` | aitoearn-ai, aitoearn-server | MongoDB connection password | `password` |
-| `REDIS_PASSWORD` | aitoearn-ai, aitoearn-server | Redis password | `password` |
-| `JWT_SECRET` | aitoearn-ai, aitoearn-server | JWT signing secret | `change-this-jwt-secret` |
-| `INTERNAL_TOKEN` | aitoearn-ai, aitoearn-server | Inter-service auth token | `change-this-secret-token` |
-| `APP_DOMAIN` | aitoearn-server | Application domain | `localhost` |
-| `ASSETS_CONFIG` | aitoearn-ai, aitoearn-server | Asset storage config (JSON) | Built-in RustFS |
+| `MONGODB_PASSWORD` | genybee-ai, genybee-server | MongoDB connection password | `password` |
+| `REDIS_PASSWORD` | genybee-ai, genybee-server | Redis password | `password` |
+| `JWT_SECRET` | genybee-ai, genybee-server | JWT signing secret | `change-this-jwt-secret` |
+| `INTERNAL_TOKEN` | genybee-ai, genybee-server | Inter-service auth token | `change-this-secret-token` |
+| `APP_DOMAIN` | genybee-server | Application domain | `localhost` |
+| `ASSETS_CONFIG` | genybee-ai, genybee-server | Asset storage config (JSON) | Built-in RustFS |
 
 ### Relay
 
 | Variable | Service | Description |
 |----------|---------|-------------|
-| `RELAY_SERVER_URL` | aitoearn-server | Relay server URL (`https://aitoearn.ai/api`) |
-| `RELAY_API_KEY` | aitoearn-server | Your API Key |
-| `RELAY_CALLBACK_URL` | aitoearn-server | OAuth callback (`http://127.0.0.1:8080/api/plat/relay-callback`) |
+| `RELAY_SERVER_URL` | genybee-server | Relay server URL (`https://genybee.ai/api`) |
+| `RELAY_API_KEY` | genybee-server | Your API Key |
+| `RELAY_CALLBACK_URL` | genybee-server | OAuth callback (`http://127.0.0.1:8080/api/plat/relay-callback`) |
 
 ### AI Services & Model Configuration
 
-AI variables are configured in the `aitoearn-ai` service (some are also needed in `aitoearn-server`, noted below). Default placeholder keys allow the app to start, but AI features require real keys.
+AI variables are configured in the `genybee-ai` service (some are also needed in `genybee-server`, noted below). Default placeholder keys allow the app to start, but AI features require real keys.
 
-Models are defined in `project/aitoearn-backend/apps/aitoearn-ai/config/config.js` under `ai.models`. You can add, remove, or modify models. All model pricing must be set to `0`. Restart the service after changes: `docker compose restart aitoearn-ai`.
+Models are defined in `project/genybee-backend/apps/genybee-ai/config/config.js` under `ai.models`. You can add, remove, or modify models. All model pricing must be set to `0`. Restart the service after changes: `docker compose restart genybee-ai`.
 
 #### OpenAI / Relay Service
 
@@ -285,8 +285,8 @@ Models are defined in `project/aitoearn-backend/apps/aitoearn-ai/config/config.j
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `OPENAI_API_KEY` | API key (`aitoearn-ai` + `aitoearn-server`) | `sk-placeholder` |
-| `OPENAI_BASE_URL` | API URL (`aitoearn-ai` + `aitoearn-server`) | `https://api.openai.com/v1` |
+| `OPENAI_API_KEY` | API key (`genybee-ai` + `genybee-server`) | `sk-placeholder` |
+| `OPENAI_BASE_URL` | API URL (`genybee-ai` + `genybee-server`) | `https://api.openai.com/v1` |
 
 **Built-in models:**
 

@@ -1,5 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { QueueService } from '@yikart/genybee-queue'
 import { AccountType, AppException, ResponseCode, TableDto } from '@yikart/common'
 import { Account, AccountGroup, AccountGroupRepository, AccountRepository, AccountStatus } from '@yikart/mongodb'
 import { AccountPortraitReportData } from '../channel/common'

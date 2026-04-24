@@ -1,5 +1,5 @@
 import { Inject, Injectable } from '@nestjs/common'
-import { QueueService } from '@yikart/aitoearn-queue'
+import { QueueService } from '@yikart/genybee-queue'
 import { PostCategory, PostMediaStatus, PostSubCategory } from '@yikart/channel-db'
 import { PublishRecord, PublishStatus } from '@yikart/mongodb'
 import { PublishRecordService } from '../../../publish-record/publish-record.service'

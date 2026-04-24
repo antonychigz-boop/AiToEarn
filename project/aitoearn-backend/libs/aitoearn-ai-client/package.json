@@ -1,10 +1,10 @@
 {
-  "name": "@yikart/aitoearn-ai-client",
+  "name": "@yikart/genybee-ai-client",
   "type": "commonjs",
   "version": "0.0.1",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yikart/aitoearn-monorepo.git"
+    "url": "https://github.com/yikart/genybee-monorepo.git"
   },
   "main": "./src/index.js",
   "types": "./src/index.d.ts",

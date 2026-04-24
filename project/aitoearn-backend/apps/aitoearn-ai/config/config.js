@@ -82,7 +82,7 @@ module.exports = {
   },
   mongodb: {
     uri: `mongodb://${MONGODB_USERNAME}:${encodeURIComponent(MONGODB_PASSWORD)}@${MONGODB_HOST}:${MONGODB_PORT}/?authSource=admin&directConnection=true`,
-    dbName: 'aitoearn',
+    dbName: 'genybee',
   },
   auth: {
     secret: JWT_SECRET,
@@ -101,7 +101,7 @@ module.exports = {
       accessKeyId: VOLCENGINE_ACCESS_KEY_ID,
       secretAccessKey: VOLCENGINE_SECRET_ACCESS_KEY,
       spaceName: VOLCENGINE_VOD_SPACE_NAME,
-      playbackBaseUrl: 'http://vod.assets.aitoearn.ai',
+      playbackBaseUrl: 'http://vod.assets.genybee.ai',
       urlAuthPrimaryKey: 'd8eea018341d4e9687ead69bea628271',
     },
     openai: {

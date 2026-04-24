@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Query } from '@nestjs/common'
 import { ApiTags } from '@nestjs/swagger'
-import { GetToken, TokenInfo } from '@yikart/aitoearn-auth'
+import { GetToken, TokenInfo } from '@yikart/genybee-auth'
 import { ApiDoc, TableDto } from '@yikart/common'
 import { AddReplyCommentRecordDto, ReplyCommentRecordListDto } from './reply-comment-record.dto'
 import { ReplyCommentRecordService } from './reply-comment-record.service'

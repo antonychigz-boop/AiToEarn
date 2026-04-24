@@ -1,6 +1,6 @@
 import { Injectable, UnauthorizedException } from '@nestjs/common'
 import { JwtService } from '@nestjs/jwt'
-import { TokenInfo } from './aitoearn-auth.interface'
+import { TokenInfo } from './genybee-auth.interface'
 
 @Injectable()
 export class AitoearnAuthService {

@@ -1,8 +1,8 @@
-# [Aitoearn: The Best Open-Source AI Agent for Content Marketing](https://aitoearn.ai)
+# [Geny Bee: The Best Open-Source AI Agent for Content Marketing](https://genybee.ai)
 
-<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FAiToEarn | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/20785" target="_blank"><img src="https://trendshift.io/api/badge/repositories/20785" alt="yikart%2FGeny Bee | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-[![GitHub stars](https://img.shields.io/github/stars/yikart/AiToEarn?color=fa6470)](https://github.com/yikart/AiToEarn/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/yikart/Geny Bee?color=fa6470)](https://github.com/yikart/Geny Bee/stargazers)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Required Node.JS 20.18.x](https://img.shields.io/static/v1?label=node&message=20.18.x&logo=node.js&color=3f893e)](https://nodejs.org/about/releases)
 
@@ -10,12 +10,12 @@ English | [简体中文](README.md) | [日本語](README_JA.md)
 
 **Monetize · Publish · Engage · Create — all in one platform.**
 
-AiToEarn helps OPCs (One-Person Companies), creators, brands, and businesses build, distribute, and monetize content with **AI-powered automation** across the world's most popular platforms.
+Geny Bee helps OPCs (One-Person Companies), creators, brands, and businesses build, distribute, and monetize content with **AI-powered automation** across the world's most popular platforms.
 
 Supported Channels:
 Douyin, Xiaohongshu (Rednote), Kuaishou, Bilibili, TikTok, YouTube, Facebook, Instagram, Threads, Twitter (X), Pinterest, LinkedIn
 
-## 🚀 Quick Start with AiToEarn (5 Ways)
+## 🚀 Quick Start with Geny Bee (5 Ways)
 
 | Option | Best for | Deployment needed? |
 |--------|----------|-------------------|
@@ -29,21 +29,21 @@ Douyin, Xiaohongshu (Rednote), Kuaishou, Bilibili, TikTok, YouTube, Facebook, In
 
 ## What's New
 
-- **2026-04-20**: OpenClaw now supports AiToEarn earning workflows, so you can receive and execute monetization tasks directly inside OpenClaw.
-- **2026-03-26**: [2.1 version](https://www.aitoearn.ai/) — Content marketplace launched; added OpenClaw support for using AiToEarn directly within OpenClaw; added MCP protocol support for using AiToEarn in Claude, Cursor, and any MCP-compatible Agent or LLM.
-- **2026-02-07**: [1.8.0 version](https://www.aitoearn.ai/) — Added offline business promotion solutions for restaurants, retail stores, hotels, beauty salons, gyms, and more.
-- **2025-12-15**: "All In Agent" arrives! We've introduced a super AI agent that can automatically generate and publish content. [v1.4.3](https://github.com/yikart/AiToEarn/releases/tag/v1.4.3)
-- **2025-11-28**: Support automatic updates within the application. Added AI functions: abbreviation, expansion, image creation, video creation, tag generation, etc. [v1.4.0](https://github.com/yikart/AiToEarn/releases/tag/v1.4.0)
-- **2025-11-12**: The first open-source, fully usable version. [v1.3.2](https://github.com/yikart/AiToEarn/releases/tag/v1.3.2)
-- **2025-09-16**: First international version, added support for Facebook, Instagram, Threads, Twitter, YouTube, TikTok, Pinterest. [v1.0.18](https://github.com/yikart/AiToEarn/releases/tag/v1.0.18)
-- **2025-02-26**: First open-source release, initial support for one-click publishing to Xiaohongshu, Douyin, Kuaishou, and WeChat Channels. [v0.1.1](https://github.com/yikart/AiToEarn/releases/tag/v0.1.1)
+- **2026-04-20**: OpenClaw now supports Geny Bee earning workflows, so you can receive and execute monetization tasks directly inside OpenClaw.
+- **2026-03-26**: [2.1 version](https://www.genybee.ai/) — Content marketplace launched; added OpenClaw support for using Geny Bee directly within OpenClaw; added MCP protocol support for using Geny Bee in Claude, Cursor, and any MCP-compatible Agent or LLM.
+- **2026-02-07**: [1.8.0 version](https://www.genybee.ai/) — Added offline business promotion solutions for restaurants, retail stores, hotels, beauty salons, gyms, and more.
+- **2025-12-15**: "All In Agent" arrives! We've introduced a super AI agent that can automatically generate and publish content. [v1.4.3](https://github.com/yikart/Geny Bee/releases/tag/v1.4.3)
+- **2025-11-28**: Support automatic updates within the application. Added AI functions: abbreviation, expansion, image creation, video creation, tag generation, etc. [v1.4.0](https://github.com/yikart/Geny Bee/releases/tag/v1.4.0)
+- **2025-11-12**: The first open-source, fully usable version. [v1.3.2](https://github.com/yikart/Geny Bee/releases/tag/v1.3.2)
+- **2025-09-16**: First international version, added support for Facebook, Instagram, Threads, Twitter, YouTube, TikTok, Pinterest. [v1.0.18](https://github.com/yikart/Geny Bee/releases/tag/v1.0.18)
+- **2025-02-26**: First open-source release, initial support for one-click publishing to Xiaohongshu, Douyin, Kuaishou, and WeChat Channels. [v0.1.1](https://github.com/yikart/Geny Bee/releases/tag/v0.1.1)
 
 <details>
   <summary><h2 style="display:inline;margin:0">Table of Contents</h2></summary>
 
   <br/>
 
-  1. [Quick Start with AiToEarn (5 Ways)](#-quick-start-with-aitoearn-5-ways)
+  1. [Quick Start with Geny Bee (5 Ways)](#-quick-start-with-genybee-5-ways)
   2. [What's New](#whats-new)
   3. [Key Features](#key-features)
   4. [How to Get an API Key](#get-api-key)
@@ -54,7 +54,7 @@ Douyin, Xiaohongshu (Rednote), Kuaishou, Bilibili, TikTok, YouTube, Facebook, In
 
 ## Key Features
 
-AiToEarn provides four core Agent capabilities around the creator's full monetization pipeline:
+Geny Bee provides four core Agent capabilities around the creator's full monetization pipeline:
 
 > **Monetize · Publish · Engage · Create**
 
@@ -62,7 +62,7 @@ AiToEarn provides four core Agent capabilities around the creator's full monetiz
 
 ### 💰 Monetize — Earn from Your Content
 
-The core mission of AiToEarn: **help every creator earn money**.
+The core mission of Geny Bee: **help every creator earn money**.
 
 Creators can sell content on the platform to complete brand promotion tasks. All settlements are results-driven, with three models:
 
@@ -95,7 +95,7 @@ Distribute content to 10+ major platforms worldwide with one click — no more m
 
 ### 💬 Engage — Content Engagement Agent
 
-Automate engagement operations across all supported platforms via the AiToEarn browser extension.
+Automate engagement operations across all supported platforms via the Geny Bee browser extension.
 
 - **Automated Actions**: Auto-like, bookmark, and follow — batch operations at scale
 - **AI Smart Replies**: Use LLMs to generate targeted replies for each comment
@@ -132,8 +132,8 @@ We've rebuilt the content creation workflow with Agents. Just tell the Agent wha
 
 The simplest way — just open your browser:
 
-- 🇨🇳 China users: **[aitoearn.cn](https://aitoearn.cn/)**
-- 🌍 International users: **[aitoearn.ai](https://aitoearn.ai/)**
+- 🇨🇳 China users: **[genybee.cn](https://genybee.cn/)**
+- 🌍 International users: **[genybee.ai](https://genybee.ai/)**
 
 ---
 
@@ -143,7 +143,7 @@ The simplest way — just open your browser:
 
 **3 steps**:
 
-1. Open [aitoearn.cn](https://aitoearn.cn/) (China) or [aitoearn.ai](https://aitoearn.ai/) (international), sign up and log in
+1. Open [genybee.cn](https://genybee.cn/) (China) or [genybee.ai](https://genybee.ai/) (international), sign up and log in
 2. Click **Settings** in the left menu
 3. Go to **API Key**, click Create, and copy the generated key
 
@@ -160,14 +160,14 @@ The simplest way — just open your browser:
 **Install the plugin**
 
 ```bash
-npx -y @aitoearn/openclaw-plugin-cli
+npx -y @genybee/openclaw-plugin-cli
 ```
 
 On first run, follow the prompts to complete the required selections and enter your API Key to finish setup.
 
-After setup, you can receive and execute AiToEarn earning tasks directly inside OpenClaw:
+After setup, you can receive and execute Geny Bee earning tasks directly inside OpenClaw:
 
-<img src="presentation/openclaw-earn-demo.png" alt="Run AiToEarn earning tasks in OpenClaw" width="360">
+<img src="presentation/openclaw-earn-demo.png" alt="Run Geny Bee earning tasks in OpenClaw" width="360">
 
 ---
 
@@ -175,7 +175,7 @@ After setup, you can receive and execute AiToEarn earning tasks directly inside 
 
 > Prerequisite: [Get an API Key](#get-api-key) first
 
-AiToEarn works with any MCP-compatible AI assistant. Here's how to configure the most popular ones:
+Geny Bee works with any MCP-compatible AI assistant. Here's how to configure the most popular ones:
 
 <details open>
 <summary><b>Claude Desktop</b></summary>
@@ -185,9 +185,9 @@ Find and edit `claude_desktop_config.json`, add:
 ```json
 {
   "mcpServers": {
-    "aitoearn": {
+    "genybee": {
       "type": "http",
-      "url": "https://aitoearn.ai/api/unified/mcp",
+      "url": "https://genybee.ai/api/unified/mcp",
       "headers": {
         "x-api-key": "your-api-key"
       }
@@ -204,7 +204,7 @@ Find and edit `claude_desktop_config.json`, add:
 In Cursor's MCP settings, add:
 
 ```
-MCP URL: https://aitoearn.ai/api/unified/mcp
+MCP URL: https://genybee.ai/api/unified/mcp
 Auth Header: x-api-key: your-api-key
 ```
 
@@ -217,14 +217,14 @@ Any MCP-compatible tool just needs two pieces of info:
 
 | Setting | Value |
 |---------|-------|
-| **MCP URL** | `https://aitoearn.ai/api/unified/mcp` |
+| **MCP URL** | `https://genybee.ai/api/unified/mcp` |
 | **Auth Header** | `x-api-key: your-api-key` |
 
-SSE transport is also available: `https://aitoearn.ai/api/unified/sse`
+SSE transport is also available: `https://genybee.ai/api/unified/sse`
 
 </details>
 
-> 💡 For self-hosted instances, replace `aitoearn.ai` with your own address (e.g., `localhost:8080`).
+> 💡 For self-hosted instances, replace `genybee.ai` with your own address (e.g., `localhost:8080`).
 
 ---
 
@@ -232,11 +232,11 @@ SSE transport is also available: `https://aitoearn.ai/api/unified/sse`
 
 > Prerequisite: [Docker](https://docs.docker.com/get-docker/) installed
 
-For teams wanting to run AiToEarn on their own server. 3 commands, no manual database setup:
+For teams wanting to run Geny Bee on their own server. 3 commands, no manual database setup:
 
 ```bash
-git clone https://github.com/yikart/AiToEarn.git
-cd AiToEarn
+git clone https://github.com/yikart/Geny Bee.git
+cd Geny Bee
 docker compose up -d
 ```
 
@@ -244,17 +244,17 @@ Open **[http://localhost:8080](http://localhost:8080)** and you're ready to go.
 
 #### Configure Relay (Strongly Recommended)
 
-> **Why Relay?** Publishing content requires logging into social media accounts (TikTok, Instagram, YouTube, etc.), which need OAuth developer credentials. With Relay, you can use the official aitoearn.ai credentials — **no need to register as a developer on each platform**.
+> **Why Relay?** Publishing content requires logging into social media accounts (TikTok, Instagram, YouTube, etc.), which need OAuth developer credentials. With Relay, you can use the official genybee.ai credentials — **no need to register as a developer on each platform**.
 
-Add to `docker-compose.yml` under `aitoearn-server` (see [How to Get an API Key](#get-api-key)):
+Add to `docker-compose.yml` under `genybee-server` (see [How to Get an API Key](#get-api-key)):
 
 ```yaml
-RELAY_SERVER_URL: https://aitoearn.ai/api
+RELAY_SERVER_URL: https://genybee.ai/api
 RELAY_API_KEY: your-api-key
 RELAY_CALLBACK_URL: http://127.0.0.1:8080/api/plat/relay-callback
 ```
 
-Then restart: `docker compose restart aitoearn-server`
+Then restart: `docker compose restart genybee-server`
 
 > 📖 Full deployment guide (production config, AI services, OAuth, storage, etc.): [DOCKER_DEPLOYMENT_EN.md](DOCKER_DEPLOYMENT_EN.md).
 
@@ -270,17 +270,17 @@ For local development and debugging. You can use Docker for MongoDB/Redis, or po
 #### 1. Start the backend services
 
 ```bash
-cd project/aitoearn-backend
+cd project/genybee-backend
 pnpm install
 # Copy config files for local development
-cp apps/aitoearn-ai/config/config.js apps/aitoearn-ai/config/local.config.js
-cp apps/aitoearn-server/config/config.js apps/aitoearn-server/config/local.config.js
-pnpm nx serve aitoearn-ai
+cp apps/genybee-ai/config/config.js apps/genybee-ai/config/local.config.js
+cp apps/genybee-server/config/config.js apps/genybee-server/config/local.config.js
+pnpm nx serve genybee-ai
 # in another terminal
-pnpm nx serve aitoearn-server
+pnpm nx serve genybee-server
 ```
 
-#### 2. Start the frontend `aitoearn-web`
+#### 2. Start the frontend `genybee-web`
 
 ```bash
 pnpm install
@@ -294,10 +294,10 @@ pnpm run dev
 
 ```bash
 # Clone the repo
-git clone https://github.com/yikart/AttAiToEarn.git
+git clone https://github.com/yikart/AttGeny Bee.git
 
 # Enter directory
-cd AttAiToEarn
+cd AttGeny Bee
 
 # Install dependencies
 npm install
@@ -309,7 +309,7 @@ npm run rebuild
 npm run dev
 ```
 
-The Electron project provides a desktop client for AiToEarn.
+The Electron project provides a desktop client for Geny Bee.
 
 </details>
 
@@ -319,7 +319,7 @@ Please see [Contributing Guide](./CONTRIBUTING.md) to get started.
 
 ## Contact
 
-If you run into usage difficulties, questions, or unexpected behavior, please open a [GitHub Issue](https://github.com/yikart/AiToEarn/issues) first so we can track and respond in one place.
+If you run into usage difficulties, questions, or unexpected behavior, please open a [GitHub Issue](https://github.com/yikart/Geny Bee/issues) first so we can track and respond in one place.
 
 - Telegram: [https://t.me/harryyyy2025](https://t.me/harryyyy2025)
 - WeChat: Scan to add

@@ -12,8 +12,8 @@ export const DEFAULT_POLLING_INTERVAL = 2000
  */
 export const PLUGIN_DOWNLOAD_LINKS = {
   chrome:
-    'https://chromewebstore.google.com/detail/aitoearn-extension/hnmocdhmnfgcjnedmdgfefcobideaeja',
-  china: 'https://ai-to-earn.oss-cn-beijing.aliyuncs.com/comment/aitoearn-extension.crx',
+    'https://chromewebstore.google.com/detail/genybee-extension/hnmocdhmnfgcjnedmdgfefcobideaeja',
+  china: 'https://ai-to-earn.oss-cn-beijing.aliyuncs.com/comment/genybee-extension.crx',
 } as const
 
 /**
